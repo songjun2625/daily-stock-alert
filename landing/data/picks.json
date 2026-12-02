@@ -26,7 +26,7 @@
         "sector": "전선·전력인프라",
         "price": 128700,
         "change_pct_1d": 12.303664921465973,
-        "market_cap": 3932440756224.0,
+        "market_cap": 4305212932096.0,
         "operating_margin": 0.35575,
         "revenue_growth": 0.1,
         "pe_ratio": null,
@@ -131,7 +131,7 @@
         "sector": "바이오·헬스케어",
         "price": 1300000,
         "change_pct_1d": -2.985074626865669,
-        "market_cap": 63062375661568.0,
+        "market_cap": 63304923873280.0,
         "operating_margin": 0.43622002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
@@ -241,12 +241,12 @@
         "sector": "전선·전력인프라",
         "price": 480000,
         "change_pct_1d": 5.96026490066226,
-        "market_cap": 17276497559552.0,
+        "market_cap": 17744403628032.0,
         "operating_margin": 0.25451002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.6598299575000053,
-        "rsi": 58.09445933142577,
+        "drawdown_52w": 0.6598299876342886,
+        "rsi": 58.09445932853474,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -341,7 +341,7 @@
         "sector": "전선·전력인프라",
         "price": 41300,
         "change_pct_1d": 2.1013597033374465,
-        "market_cap": 1718609641472.0,
+        "market_cap": 1716529004544.0,
         "operating_margin": 0.10885999,
         "revenue_growth": 0.135,
         "pe_ratio": null,
@@ -452,12 +452,12 @@
       "sector": "반도체",
       "price": 1260000,
       "change_pct_1d": 1.859337105901382,
-      "market_cap": 888518406569984.0,
+      "market_cap": 910378716364800.0,
       "operating_margin": 0.745,
       "revenue_growth": 3.279,
       "pe_ratio": null,
       "drawdown_52w": 0.5598925928351562,
-      "rsi": 52.76700673167516,
+      "rsi": 52.76700673167528,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
@@ -552,8 +552,8 @@
       "news_negative": 0,
       "news_headlines": [
         {
-          "title": "SK hynix Soars 20% in a Week as Memory Stocks Rebound and It Doubles Its Buyback",
-          "link": "https://www.tikr.com/blog/sk-hynix-soars-20-in-a-week-as-memory-stocks-rebound-and-it-doubles-its-buyback?ref=yahoofinance&tlnk=yf-261202-hp29hh2c",
+          "title": "Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?",
+          "link": "https://247wallst.com/investing/2026/12/02/micron-stock-just-had-its-worst-november-since-2008-time-to-buy-the-dip/",
           "score": 5,
           "positive": [
             "Buy"
@@ -561,21 +561,30 @@
           "negative": []
         },
         {
-          "title": "SK Hynix Soars 5%, Micron Up 6% on Record Korean Chip Exports and HBM Pricing",
-          "link": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp",
+          "title": "Can Micron Grow HBM Volumes 67% Next Year, More Than 2.5x SK Hynix’s Pace? Here’s the Upside Scenario",
+          "link": "https://www.tikr.com/blog/micron-hbm-volume-growth-2027-sk-hynix-upside?ref=yahoofinance&tlnk=yf-261202-q79wjg8q",
           "score": 5,
           "positive": [
             "HBM"
           ],
           "negative": []
+        },
+        {
+          "title": "SK hynix Soars 20% in a Week as Memory Stocks Rebound and It Doubles Its Buyback",
+          "link": "https://www.tikr.com/blog/sk-hynix-soars-20-in-a-week-as-memory-stocks-rebound-and-it-doubles-its-buyback?ref=yahoofinance&tlnk=yf-261202-hp29hh2c",
+          "score": 5,
+          "positive": [
+            "Buy"
+          ],
+          "negative": []
         }
       ]
     },
-    "updated_at_iso": "2026-12-01T21:18:19.542959+09:00",
-    "updated_at_kst": "2026.12.01 (화) 21:18 KST"
+    "updated_at_iso": "2026-12-03T03:32:38.139715+09:00",
+    "updated_at_kst": "2026.12.03 (목) 03:32 KST"
   },
-  "updated_at_iso": "2026-12-02T20:49:12.900581+09:00",
-  "updated_at_kst": "2026.12.02 (수) 20:49 KST",
+  "updated_at_iso": "2026-12-03T03:32:38.139715+09:00",
+  "updated_at_kst": "2026.12.03 (목) 03:32 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
