@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 21.96,
+      "value": 19.63,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -464,7 +464,7 @@
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 102.0,
+      "score": 112.0,
       "reasons": [
         "영업이익률 74%",
         "매출 성장 +328%"
@@ -545,25 +545,49 @@
         ],
         "hold_days": 5
       },
-      "quant_score": 195.0
+      "quant_score": 195.0,
+      "score_original": 102.0,
+      "news_boost": 10.0,
+      "news_positive": 2,
+      "news_negative": 0,
+      "news_headlines": [
+        {
+          "title": "SK hynix Soars 20% in a Week as Memory Stocks Rebound and It Doubles Its Buyback",
+          "link": "https://www.tikr.com/blog/sk-hynix-soars-20-in-a-week-as-memory-stocks-rebound-and-it-doubles-its-buyback?ref=yahoofinance&tlnk=yf-261202-hp29hh2c",
+          "score": 5,
+          "positive": [
+            "Buy"
+          ],
+          "negative": []
+        },
+        {
+          "title": "SK Hynix Soars 5%, Micron Up 6% on Record Korean Chip Exports and HBM Pricing",
+          "link": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp",
+          "score": 5,
+          "positive": [
+            "HBM"
+          ],
+          "negative": []
+        }
+      ]
     },
     "updated_at_iso": "2026-12-01T21:18:19.542959+09:00",
     "updated_at_kst": "2026.12.01 (화) 21:18 KST"
   },
-  "updated_at_iso": "2026-12-01T21:18:19.542959+09:00",
-  "updated_at_kst": "2026.12.01 (화) 21:18 KST",
+  "updated_at_iso": "2026-12-02T20:49:12.900581+09:00",
+  "updated_at_kst": "2026.12.02 (수) 20:49 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 21.96,
-      "light": "🟡",
-      "label": "조심해서 매수",
-      "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
+      "vix": 19.63,
+      "light": "🟢",
+      "label": "매수 OK",
+      "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2026-12-01T12:53:12.872572+09:00",
-    "updated_at_kst": "2026.12.01 (화) 12:53 KST"
+    "updated_at_iso": "2026-12-02T20:49:12.900581+09:00",
+    "updated_at_kst": "2026.12.02 (수) 20:49 KST"
   },
   "futures": {
     "picks": [
