@@ -10,7 +10,7 @@
     "market": "kr",
     "name": "삼성바이오로직스",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -0.17,
+    "sector_momentum_5d_pct": -0.63,
     "sector_status": "➡️ 보합"
   },
   "267260": {
@@ -30,11 +30,11 @@
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 15.03,
+    "sector_momentum_5d_pct": 18.4,
     "sector_status": "🔥 강세"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-03T03:32:43+09:00",
+    "generated_at_iso": "2026-12-04T00:52:56+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
