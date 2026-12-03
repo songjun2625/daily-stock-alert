@@ -21,60 +21,59 @@
   "kr": {
     "picks": [
       {
-        "ticker": "207940",
-        "name": "삼성바이오로직스",
-        "sector": "바이오·헬스케어",
-        "price": 1300000,
-        "change_pct_1d": -2.985074626865669,
-        "market_cap": 63304923873280.0,
-        "operating_margin": 0.43622002,
-        "revenue_growth": 0.185,
+        "ticker": "005930",
+        "name": "삼성전자",
+        "sector": "반도체",
+        "price": 201000,
+        "change_pct_1d": 2.813299232736566,
+        "market_cap": 1308897323253760.0,
+        "operating_margin": 0.46132,
+        "revenue_growth": 1.269,
         "pe_ratio": null,
-        "drawdown_52w": 0.3384223918575064,
-        "rsi": 40.68414767211964,
+        "drawdown_52w": 0.43528256548180483,
+        "rsi": 50.74326829097284,
         "volume_spike": false,
         "macd_golden_cross": false,
-        "ma_aligned_up": false,
+        "ma_aligned_up": true,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 125.0,
+        "score": 162.0,
         "reasons": [
-          "RSI 41(과매도 반등 후보)",
-          "52주 고점 대비 -34%",
-          "영업이익률 44%",
-          "매출 성장 +18%"
+          "5/20일선 정배열 시작",
+          "영업이익률 46%",
+          "매출 성장 +127%"
         ],
-        "entry_low": 1262300,
-        "entry_high": 1326929,
-        "target": 1445415,
-        "stoploss": 1219214,
+        "entry_low": 193172,
+        "entry_high": 206591,
+        "target": 231191,
+        "stoploss": 184227,
         "narrative": {
-          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 41 반등 신호",
-          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 34% 떨어진 상태에서 RSI 41로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "반도체 영업이익률 46% / RSI 51 반등 신호",
+          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 51로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "44%",
+              "value": "46%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "18%",
+              "value": "127%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "41",
-              "ok": true,
+              "value": "51",
+              "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-34%",
-              "ok": true,
+              "value": "-44%",
+              "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
             {
@@ -85,8 +84,8 @@
             },
             {
               "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "단기·중기 추세선 모두 상승 시작."
             },
             {
@@ -119,167 +118,44 @@
               "points": 37.5
             },
             {
-              "name": "RSI 30~45 구간",
-              "points": 20
-            },
-            {
-              "name": "52주 -10~-35%",
-              "points": 15
+              "name": "5/20일선 정배열",
+              "points": 8
             }
           ],
           "hold_days": 5
         }
       },
       {
-        "ticker": "062040",
-        "name": "산일전기",
+        "ticker": "267260",
+        "name": "HD현대일렉트릭",
         "sector": "전선·전력인프라",
-        "price": 128700,
-        "change_pct_1d": 12.303664921465973,
-        "market_cap": 4305212932096.0,
-        "operating_margin": 0.35575,
-        "revenue_growth": 0.1,
+        "price": 592000,
+        "change_pct_1d": 20.081135902636916,
+        "market_cap": 21307680882688.0,
+        "operating_margin": 0.25451002,
+        "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.6140929535232383,
-        "rsi": 50.271733790854334,
+        "drawdown_52w": 0.5804569847489559,
+        "rsi": 71.15529706443826,
         "volume_spike": true,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 117.0,
+        "score": 140.0,
         "reasons": [
           "거래량 5일평균 1.5배+",
-          "영업이익률 36%",
-          "매출 성장 +10%"
-        ],
-        "entry_low": 121625,
-        "entry_high": 133754,
-        "target": 155990,
-        "stoploss": 113539,
-        "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 36% / RSI 50 반등 신호",
-          "thesis": "산일전기(062040)는 매출 성장률 10% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 50로 중립 구간이며, 거래량 1.5배+로 자금 유입이 확인됩니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "36%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "10%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "50",
-              "ok": false,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-61%",
-              "ok": false,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "✓",
-              "ok": true,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 30.0
-            },
-            {
-              "name": "거래량 1.5배+",
-              "points": 7
-            }
-          ],
-          "hold_days": 5
-        },
-        "score_original": 127.0,
-        "news_boost": -10.0,
-        "news_positive": 0,
-        "news_negative": 1,
-        "news_headlines": [
-          {
-            "title": "옥석 가리는 초고수들…셀트리온·산일전기 사고, 지투지·LS일렉 팔아",
-            "link": "https://www.hankyung.com/article/202612036795i",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "사고"
-            ]
-          }
-        ]
-      },
-      {
-        "ticker": "267260",
-        "name": "HD현대일렉트릭",
-        "sector": "전선·전력인프라",
-        "price": 480000,
-        "change_pct_1d": 5.96026490066226,
-        "market_cap": 17744403628032.0,
-        "operating_margin": 0.25451002,
-        "revenue_growth": 0.185,
-        "pe_ratio": null,
-        "drawdown_52w": 0.6598299876342886,
-        "rsi": 58.09445932853474,
-        "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 116.0,
-        "reasons": [
           "영업이익률 25%",
           "매출 성장 +18%"
         ],
-        "entry_low": 459025,
-        "entry_high": 494982,
-        "target": 560903,
-        "stoploss": 435054,
+        "entry_low": 565775,
+        "entry_high": 610732,
+        "target": 693153,
+        "stoploss": 535804,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 58 반등 신호",
-          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 66% 떨어진 상태에서 RSI 58로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 71 반등 신호",
+          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 71로 중립 구간이며, 거래량 1.5배+로 자금 유입이 확인됩니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -295,13 +171,13 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "58",
+              "value": "71",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-66%",
+              "value": "-58%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -319,8 +195,8 @@
             },
             {
               "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
             },
             {
@@ -345,6 +221,10 @@
             {
               "name": "매출 성장 ≥5%",
               "points": 37.5
+            },
+            {
+              "name": "거래량 1.5배+",
+              "points": 7
             }
           ],
           "hold_days": 5
@@ -354,34 +234,34 @@
         "ticker": "112610",
         "name": "CS윈드",
         "sector": "전선·전력인프라",
-        "price": 41300,
-        "change_pct_1d": 2.1013597033374465,
-        "market_cap": 1716529004544.0,
+        "price": 46250,
+        "change_pct_1d": 12.12121212121211,
+        "market_cap": 1924593090560.0,
         "operating_margin": 0.10885999,
         "revenue_growth": 0.135,
         "pe_ratio": null,
-        "drawdown_52w": 0.46293888166449937,
-        "rsi": 44.49915865188842,
-        "volume_spike": false,
-        "macd_golden_cross": true,
+        "drawdown_52w": 0.3985695708712614,
+        "rsi": 58.966988474796004,
+        "volume_spike": true,
+        "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 106.77,
+        "score": 129.77,
         "reasons": [
-          "RSI 44(과매도 반등 후보)",
-          "MACD 골든크로스",
+          "52주 고점 대비 -40%",
+          "거래량 5일평균 1.5배+",
           "영업이익률 11%",
           "매출 성장 +14%"
         ],
-        "entry_low": 39678,
-        "entry_high": 42459,
-        "target": 47559,
-        "stoploss": 37823,
+        "entry_low": 44515,
+        "entry_high": 47489,
+        "target": 52942,
+        "stoploss": 42532,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 11% / RSI 44 반등 신호",
-          "thesis": "CS윈드(112610)는 매출 성장률 14% · 영업이익률 11%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 46% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+          "one_liner": "전선·전력인프라 영업이익률 11% / RSI 59 반등 신호",
+          "thesis": "CS윈드(112610)는 매출 성장률 14% · 영업이익률 11%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 40% 떨어진 상태에서 RSI 59로 중립 구간이며, 거래량 1.5배+로 자금 유입이 확인됩니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -397,20 +277,20 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "44",
-              "ok": true,
+              "value": "59",
+              "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-46%",
+              "value": "-40%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
             {
               "label": "MACD 골든크로스",
-              "value": "✓",
-              "ok": true,
+              "value": "—",
+              "ok": false,
               "explain": "추세 전환의 첫 신호."
             },
             {
@@ -421,8 +301,8 @@
             },
             {
               "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
             },
             {
@@ -449,12 +329,113 @@
               "points": 37.5
             },
             {
-              "name": "RSI 30~45 구간",
-              "points": 20
+              "name": "거래량 1.5배+",
+              "points": 7
+            }
+          ],
+          "hold_days": 5
+        }
+      },
+      {
+        "ticker": "042700",
+        "name": "한미반도체",
+        "sector": "반도체",
+        "price": 183200,
+        "change_pct_1d": 3.7960339943342802,
+        "market_cap": 17377069629440.0,
+        "operating_margin": 0.45439997,
+        "revenue_growth": 0.089,
+        "pe_ratio": null,
+        "drawdown_52w": 0.5526251526251527,
+        "rsi": 53.59727885709167,
+        "volume_spike": false,
+        "macd_golden_cross": false,
+        "ma_aligned_up": true,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 128.36,
+        "reasons": [
+          "5/20일선 정배열 시작",
+          "영업이익률 45%",
+          "매출 성장 +9%"
+        ],
+        "entry_low": 174125,
+        "entry_high": 189682,
+        "target": 218203,
+        "stoploss": 163754,
+        "narrative": {
+          "one_liner": "반도체 영업이익률 45% / RSI 54 반등 신호",
+          "thesis": "한미반도체(042700)는 매출 성장률 9% · 영업이익률 45%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 55% 떨어진 상태에서 RSI 54로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "45%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
-              "name": "MACD 골든크로스",
-              "points": 10
+              "label": "매출 성장",
+              "value": "9%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "54",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-55%",
+              "ok": false,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "✓",
+              "ok": true,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 26.7
+            },
+            {
+              "name": "5/20일선 정배열",
+              "points": 8
             }
           ],
           "hold_days": 5
@@ -462,58 +443,60 @@
       }
     ],
     "quant_pick": {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "sector": "반도체",
-      "price": 1260000,
-      "change_pct_1d": 1.859337105901382,
-      "market_cap": 910378716364800.0,
-      "operating_margin": 0.745,
-      "revenue_growth": 3.279,
+      "ticker": "207940",
+      "name": "삼성바이오로직스",
+      "sector": "바이오·헬스케어",
+      "price": 1308000,
+      "change_pct_1d": 0.22988505747125743,
+      "market_cap": 63450453639168.0,
+      "operating_margin": 0.43622002,
+      "revenue_growth": 0.185,
       "pe_ratio": null,
-      "drawdown_52w": 0.5598925928351562,
-      "rsi": 52.76700673167528,
+      "drawdown_52w": 0.33435114503816793,
+      "rsi": 41.84726911587738,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 107.0,
+      "score": 125.0,
       "reasons": [
-        "영업이익률 74%",
-        "매출 성장 +328%"
+        "RSI 42(과매도 반등 후보)",
+        "52주 고점 대비 -33%",
+        "영업이익률 44%",
+        "매출 성장 +18%"
       ],
-      "entry_low": 1196727,
-      "entry_high": 1305195,
-      "target": 1504053,
-      "stoploss": 1124415,
+      "entry_low": 1272500,
+      "entry_high": 1333357,
+      "target": 1444928,
+      "stoploss": 1231929,
       "narrative": {
-        "one_liner": "반도체 영업이익률 74% / RSI 53 반등 신호",
-        "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 56% 떨어진 상태에서 RSI 53로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 42 반등 신호",
+        "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 33% 떨어진 상태에서 RSI 42로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "74%",
+            "value": "44%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "328%",
+            "value": "18%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
           {
             "label": "RSI (과매도 지수)",
-            "value": "53",
-            "ok": false,
+            "value": "42",
+            "ok": true,
             "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
           },
           {
             "label": "52주 고점 대비",
-            "value": "-56%",
-            "ok": false,
+            "value": "-33%",
+            "ok": true,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
           {
@@ -556,34 +539,25 @@
           {
             "name": "매출 성장 ≥5%",
             "points": 37.5
+          },
+          {
+            "name": "RSI 30~45 구간",
+            "points": 20
+          },
+          {
+            "name": "52주 -10~-35%",
+            "points": 15
           }
         ],
         "hold_days": 5
       },
-      "quant_score": 195.0,
-      "score_original": 112.0,
-      "news_boost": -5.0,
-      "news_positive": 1,
-      "news_negative": 1,
-      "news_headlines": [
-        {
-          "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
-          "link": "https://www.tikr.com/blog/sandisk-sells-only-nand-micron-leans-on-hbm-so-why-do-the-two-stocks-trade-in-lockstep?ref=yahoofinance&tlnk=yf-261203-8fjggjx2",
-          "score": -5,
-          "positive": [
-            "HBM"
-          ],
-          "negative": [
-            "Sell"
-          ]
-        }
-      ]
+      "quant_score": 195.0
     },
-    "updated_at_iso": "2026-12-03T03:32:38.139715+09:00",
-    "updated_at_kst": "2026.12.03 (목) 03:32 KST"
+    "updated_at_iso": "2026-12-04T07:19:39.426200+09:00",
+    "updated_at_kst": "2026.12.04 (금) 07:19 KST"
   },
-  "updated_at_iso": "2026-12-04T00:52:54.928637+09:00",
-  "updated_at_kst": "2026.12.04 (금) 00:52 KST",
+  "updated_at_iso": "2026-12-04T07:19:39.426200+09:00",
+  "updated_at_kst": "2026.12.04 (금) 07:19 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
