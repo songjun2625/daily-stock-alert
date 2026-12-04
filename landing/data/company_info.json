@@ -4,27 +4,7 @@
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 18.4,
-    "sector_status": "🔥 강세"
-  },
-  "267260": {
-    "ticker": "267260",
-    "market": "kr",
-    "name": "HD현대일렉트릭",
-    "sector": "전선·전력인프라"
-  },
-  "112610": {
-    "ticker": "112610",
-    "market": "kr",
-    "name": "CS윈드",
-    "sector": "전선·전력인프라"
-  },
-  "042700": {
-    "ticker": "042700",
-    "market": "kr",
-    "name": "한미반도체",
-    "sector": "반도체",
-    "sector_momentum_5d_pct": 18.4,
+    "sector_momentum_5d_pct": 7.33,
     "sector_status": "🔥 강세"
   },
   "207940": {
@@ -32,11 +12,31 @@
     "market": "kr",
     "name": "삼성바이오로직스",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -0.63,
+    "sector_momentum_5d_pct": -0.9,
     "sector_status": "➡️ 보합"
   },
+  "017670": {
+    "ticker": "017670",
+    "market": "kr",
+    "name": "SK텔레콤",
+    "sector": "통신"
+  },
+  "267260": {
+    "ticker": "267260",
+    "market": "kr",
+    "name": "HD현대일렉트릭",
+    "sector": "전선·전력인프라"
+  },
+  "000660": {
+    "ticker": "000660",
+    "market": "kr",
+    "name": "SK하이닉스",
+    "sector": "반도체",
+    "sector_momentum_5d_pct": 7.33,
+    "sector_status": "🔥 강세"
+  },
   "_meta": {
-    "generated_at_iso": "2026-12-04T07:19:43+09:00",
+    "generated_at_iso": "2026-12-04T20:41:30+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
