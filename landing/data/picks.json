@@ -24,33 +24,33 @@
         "ticker": "005930",
         "name": "삼성전자",
         "sector": "반도체",
-        "price": 186000,
-        "change_pct_1d": -1.4830508474576232,
-        "market_cap": 1211218492653568.0,
+        "price": 187000,
+        "change_pct_1d": 0.8086253369272267,
+        "market_cap": 1217730468380672.0,
         "operating_margin": 0.46132,
         "revenue_growth": 1.269,
         "pe_ratio": null,
-        "drawdown_52w": 0.47742565761002836,
-        "rsi": 43.54840270387536,
+        "drawdown_52w": 0.4746160720070983,
+        "rsi": 44.23056479316586,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 127.0,
+        "score": 137.0,
         "reasons": [
           "RSI 44(과매도 반등 후보)",
           "영업이익률 46%",
           "매출 성장 +127%"
         ],
-        "entry_low": 177522,
-        "entry_high": 192055,
-        "target": 218699,
-        "stoploss": 167834,
+        "entry_low": 178745,
+        "entry_high": 192896,
+        "target": 218840,
+        "stoploss": 169311,
         "narrative": {
           "one_liner": "반도체 영업이익률 46% / RSI 44 반등 신호",
-          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 48% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 47% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -72,7 +72,7 @@
             },
             {
               "label": "52주 고점 대비",
-              "value": "-48%",
+              "value": "-47%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -125,13 +125,22 @@
           "hold_days": 5
         },
         "score_original": 117.0,
-        "news_boost": 10.0,
-        "news_positive": 2,
+        "news_boost": 20.0,
+        "news_positive": 4,
         "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
-            "link": "https://www.fool.com/investing/2026/12/05/taiwan-semiconductor-tsmc-stock-no-real-rival-why-no-brainer-buy/",
+            "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
+            "link": "https://stocktwits.com/news-articles/markets/equity/skhy-samsung-cheap-analyst-skhynix-reportedly-ai-memory-gpu-math/cN500KvR9uw",
+            "score": 5,
+            "positive": [
+              "GPU"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
             "score": 5,
             "positive": [
               "Buy"
@@ -139,17 +148,8 @@
             "negative": []
           },
           {
-            "title": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
-            "link": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
-            "link": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c?siteid=yhoof2&yptr=yahoo",
+            "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+            "link": "https://www.barrons.com/articles/micron-stock-price-buybacks-abb9217e?siteid=yhoof2&yptr=yahoo",
             "score": 5,
             "positive": [
               "Buy"
@@ -162,33 +162,34 @@
         "ticker": "207940",
         "name": "삼성바이오로직스",
         "sector": "바이오·헬스케어",
-        "price": 1334000,
-        "change_pct_1d": 1.5220700152207112,
-        "market_cap": 64711697629184.0,
+        "price": 1364000,
+        "change_pct_1d": 1.943198804185342,
+        "market_cap": 66166986899456.0,
         "operating_margin": 0.43622002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.32111959287531805,
-        "rsi": 45.959190025952275,
+        "drawdown_52w": 0.305852417302799,
+        "rsi": 50.35226918930086,
         "volume_spike": false,
-        "macd_golden_cross": false,
+        "macd_golden_cross": true,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 110.0,
+        "score": 122.0,
         "reasons": [
-          "52주 고점 대비 -32%",
+          "52주 고점 대비 -31%",
+          "MACD 골든크로스",
           "영업이익률 44%",
           "매출 성장 +18%"
         ],
-        "entry_low": 1298850,
-        "entry_high": 1359107,
-        "target": 1469578,
-        "stoploss": 1258679,
+        "entry_low": 1328925,
+        "entry_high": 1389054,
+        "target": 1499290,
+        "stoploss": 1288839,
         "narrative": {
-          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 46 반등 신호",
-          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 32% 떨어진 상태에서 RSI 46로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 50 반등 신호",
+          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 31% 떨어진 상태에서 RSI 50로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -204,20 +205,20 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "46",
+              "value": "50",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-32%",
+              "value": "-31%",
               "ok": true,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
             {
               "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "추세 전환의 첫 신호."
             },
             {
@@ -258,6 +259,10 @@
             {
               "name": "52주 -10~-35%",
               "points": 15
+            },
+            {
+              "name": "MACD 골든크로스",
+              "points": 10
             }
           ],
           "hold_days": 5
@@ -267,14 +272,14 @@
         "ticker": "267260",
         "name": "HD현대일렉트릭",
         "sector": "전선·전력인프라",
-        "price": 549000,
-        "change_pct_1d": 3.9772727272727293,
-        "market_cap": 19759995289600.0,
+        "price": 544000,
+        "change_pct_1d": -2.1582733812949617,
+        "market_cap": 19580030287872.0,
         "operating_margin": 0.25451002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.6109305483567176,
-        "rsi": 61.81084343145684,
+        "drawdown_52w": 0.6144739518333393,
+        "rsi": 60.50706093638144,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -286,13 +291,13 @@
           "영업이익률 25%",
           "매출 성장 +18%"
         ],
-        "entry_low": 519700,
-        "entry_high": 569929,
-        "target": 662015,
-        "stoploss": 486214,
+        "entry_low": 513575,
+        "entry_high": 565732,
+        "target": 661353,
+        "stoploss": 478804,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 62 반등 신호",
-          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 62로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 61 반등 신호",
+          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 61로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -308,7 +313,7 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "62",
+              "value": "61",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
@@ -364,57 +369,57 @@
         }
       },
       {
-        "ticker": "000660",
-        "name": "SK하이닉스",
-        "sector": "반도체",
-        "price": 1233000,
-        "change_pct_1d": -1.5961691939345601,
-        "market_cap": 868773502386176.0,
-        "operating_margin": 0.745,
-        "revenue_growth": 3.279,
+        "ticker": "032830",
+        "name": "삼성생명",
+        "sector": "금융",
+        "price": 276000,
+        "change_pct_1d": 2.0332717190388205,
+        "market_cap": 49562639138816.0,
+        "operating_margin": 0.36351,
+        "revenue_growth": 1.228,
         "pe_ratio": null,
-        "drawdown_52w": 0.5693234658458314,
-        "rsi": 50.12503355736448,
+        "drawdown_52w": 0.44466800804828976,
+        "rsi": 57.833306882941535,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 102.0,
+        "score": 105.0,
         "reasons": [
-          "영업이익률 74%",
-          "매출 성장 +328%"
+          "영업이익률 36%",
+          "매출 성장 +123%"
         ],
-        "entry_low": 1165746,
-        "entry_high": 1281038,
-        "target": 1492407,
-        "stoploss": 1088885,
+        "entry_low": 263750,
+        "entry_high": 284750,
+        "target": 323250,
+        "stoploss": 249750,
         "narrative": {
-          "one_liner": "반도체 영업이익률 74% / RSI 50 반등 신호",
-          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 57% 떨어진 상태에서 RSI 50로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "금융 영업이익률 36% / RSI 58 반등 신호",
+          "thesis": "삼성생명(032830)는 매출 성장률 123% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 58로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "74%",
+              "value": "36%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "328%",
+              "value": "123%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "50",
+              "value": "58",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-57%",
+              "value": "-44%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -461,95 +466,61 @@
             }
           ],
           "hold_days": 5
-        },
-        "score_original": 107.0,
-        "news_boost": -5.0,
-        "news_positive": 1,
-        "news_negative": 1,
-        "news_headlines": [
-          {
-            "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-            "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "downgrade"
-            ]
-          },
-          {
-            "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
-            "link": "https://www.barrons.com/articles/micron-stock-price-buybacks-abb9217e?siteid=yhoof2&yptr=yahoo",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-rise-4-07-190009271.html",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          }
-        ]
+        }
       }
     ],
     "quant_pick": {
-      "ticker": "196170",
-      "name": "알테오젠",
-      "sector": "바이오·헬스케어",
-      "price": 180700,
-      "change_pct_1d": -1.2568306010928953,
-      "market_cap": 12561105813504.0,
-      "operating_margin": 0.52961,
-      "revenue_growth": 1.444,
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "sector": "반도체",
+      "price": 1270000,
+      "change_pct_1d": 2.9173419773095732,
+      "market_cap": 895570138890240.0,
+      "operating_margin": 0.745,
+      "revenue_growth": 3.279,
       "pe_ratio": null,
-      "drawdown_52w": 0.5662201113361379,
-      "rsi": 43.90743602351396,
+      "drawdown_52w": 0.5563996769052765,
+      "rsi": 52.480322575611396,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 100.0,
+      "score": 107.0,
       "reasons": [
-        "RSI 44(과매도 반등 후보)",
-        "영업이익률 53%",
-        "매출 성장 +144%"
+        "영업이익률 74%",
+        "매출 성장 +328%"
       ],
-      "entry_low": 173290,
-      "entry_high": 185993,
-      "target": 209282,
-      "stoploss": 164821,
+      "entry_low": 1202175,
+      "entry_high": 1318446,
+      "target": 1531610,
+      "stoploss": 1124661,
       "narrative": {
-        "one_liner": "바이오·헬스케어 영업이익률 53% / RSI 44 반등 신호",
-        "thesis": "알테오젠(196170)는 매출 성장률 144% · 영업이익률 53%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 57% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "반도체 영업이익률 74% / RSI 52 반등 신호",
+        "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 56% 떨어진 상태에서 RSI 52로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "53%",
+            "value": "74%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "144%",
+            "value": "328%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
           {
             "label": "RSI (과매도 지수)",
-            "value": "44",
-            "ok": true,
+            "value": "52",
+            "ok": false,
             "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
           },
           {
             "label": "52주 고점 대비",
-            "value": "-57%",
+            "value": "-56%",
             "ok": false,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
@@ -593,21 +564,50 @@
           {
             "name": "매출 성장 ≥5%",
             "points": 37.5
-          },
-          {
-            "name": "RSI 30~45 구간",
-            "points": 20
           }
         ],
         "hold_days": 5
       },
-      "quant_score": 195.0
+      "quant_score": 195.0,
+      "score_original": 102.0,
+      "news_boost": 5.0,
+      "news_positive": 3,
+      "news_negative": 1,
+      "news_headlines": [
+        {
+          "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
+          "link": "https://stocktwits.com/news-articles/markets/equity/skhy-samsung-cheap-analyst-skhynix-reportedly-ai-memory-gpu-math/cN500KvR9uw",
+          "score": 5,
+          "positive": [
+            "GPU"
+          ],
+          "negative": []
+        },
+        {
+          "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
+          "score": 5,
+          "positive": [
+            "Buy"
+          ],
+          "negative": []
+        },
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+          "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "score": -10,
+          "positive": [],
+          "negative": [
+            "downgrade"
+          ]
+        }
+      ]
     },
-    "updated_at_iso": "2026-12-07T13:41:24.632750+09:00",
-    "updated_at_kst": "2026.12.07 (월) 13:41 KST"
+    "updated_at_iso": "2026-12-08T17:37:49.298028+09:00",
+    "updated_at_kst": "2026.12.08 (화) 17:37 KST"
   },
-  "updated_at_iso": "2026-12-08T11:59:36.208039+09:00",
-  "updated_at_kst": "2026.12.08 (화) 11:59 KST",
+  "updated_at_iso": "2026-12-08T17:37:49.298028+09:00",
+  "updated_at_kst": "2026.12.08 (화) 17:37 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
