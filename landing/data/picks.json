@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 21.68,
+      "value": 23.26,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -381,7 +381,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 107.0,
+        "score": 102.0,
         "reasons": [
           "영업이익률 74%",
           "매출 성장 +328%"
@@ -462,14 +462,23 @@
           ],
           "hold_days": 5
         },
-        "score_original": 102.0,
-        "news_boost": 5.0,
+        "score_original": 107.0,
+        "news_boost": -5.0,
         "news_positive": 1,
-        "news_negative": 0,
+        "news_negative": 1,
         "news_headlines": [
           {
-            "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-            "link": "https://www.tikr.com/blog/anthropic-just-overtook-meta-in-market-value-one-posted-an-operating-loss-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261206-3jjx9q64",
+            "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+            "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "downgrade"
+            ]
+          },
+          {
+            "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+            "link": "https://www.barrons.com/articles/micron-stock-price-buybacks-abb9217e?siteid=yhoof2&yptr=yahoo",
             "score": 5,
             "positive": [
               "Buy"
@@ -477,17 +486,8 @@
             "negative": []
           },
           {
-            "title": "5 Best All-Time Low Stocks to Buy for 2027",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-time-low-stocks-005928036.html",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "SK Hynix (KOSE:A000660) Stock May Be Undervalued On Buyback And US Factory Plan",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-121247525.html",
+            "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-rise-4-07-190009271.html",
             "score": 5,
             "positive": [
               "Buy"
@@ -606,20 +606,20 @@
     "updated_at_iso": "2026-12-07T13:41:24.632750+09:00",
     "updated_at_kst": "2026.12.07 (월) 13:41 KST"
   },
-  "updated_at_iso": "2026-12-07T13:41:24.632750+09:00",
-  "updated_at_kst": "2026.12.07 (월) 13:41 KST",
+  "updated_at_iso": "2026-12-08T11:59:36.208039+09:00",
+  "updated_at_kst": "2026.12.08 (화) 11:59 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 21.68,
+      "vix": 23.26,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-05T06:29:42.105505+09:00",
-    "updated_at_kst": "2026.12.05 (토) 06:29 KST"
+    "updated_at_iso": "2026-12-08T11:59:36.208039+09:00",
+    "updated_at_kst": "2026.12.08 (화) 11:59 KST"
   },
   "futures": {
     "picks": [
