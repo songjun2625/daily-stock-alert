@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 23.26,
+      "value": 21.83,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -38,7 +38,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 137.0,
+        "score": 142.0,
         "reasons": [
           "RSI 44(과매도 반등 후보)",
           "영업이익률 46%",
@@ -124,11 +124,20 @@
           ],
           "hold_days": 5
         },
-        "score_original": 117.0,
-        "news_boost": 20.0,
-        "news_positive": 4,
-        "news_negative": 0,
+        "score_original": 137.0,
+        "news_boost": 5.0,
+        "news_positive": 3,
+        "news_negative": 1,
         "news_headlines": [
+          {
+            "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
+            "link": "https://www.ibtimes.com/micron-shares-fall-bernstein-ai-memory-boom-3810612",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "downgrade"
+            ]
+          },
           {
             "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
             "link": "https://stocktwits.com/news-articles/markets/equity/skhy-samsung-cheap-analyst-skhynix-reportedly-ai-memory-gpu-math/cN500KvR9uw",
@@ -146,127 +155,8 @@
               "Buy"
             ],
             "negative": []
-          },
-          {
-            "title": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
-            "link": "https://www.barrons.com/articles/micron-stock-price-buybacks-abb9217e?siteid=yhoof2&yptr=yahoo",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
           }
         ]
-      },
-      {
-        "ticker": "207940",
-        "name": "삼성바이오로직스",
-        "sector": "바이오·헬스케어",
-        "price": 1364000,
-        "change_pct_1d": 1.943198804185342,
-        "market_cap": 66166986899456.0,
-        "operating_margin": 0.43622002,
-        "revenue_growth": 0.185,
-        "pe_ratio": null,
-        "drawdown_52w": 0.305852417302799,
-        "rsi": 50.35226918930086,
-        "volume_spike": false,
-        "macd_golden_cross": true,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 122.0,
-        "reasons": [
-          "52주 고점 대비 -31%",
-          "MACD 골든크로스",
-          "영업이익률 44%",
-          "매출 성장 +18%"
-        ],
-        "entry_low": 1328925,
-        "entry_high": 1389054,
-        "target": 1499290,
-        "stoploss": 1288839,
-        "narrative": {
-          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 50 반등 신호",
-          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 31% 떨어진 상태에서 RSI 50로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "44%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "18%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "50",
-              "ok": false,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-31%",
-              "ok": true,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "✓",
-              "ok": true,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 37.5
-            },
-            {
-              "name": "52주 -10~-35%",
-              "points": 15
-            },
-            {
-              "name": "MACD 골든크로스",
-              "points": 10
-            }
-          ],
-          "hold_days": 5
-        }
       },
       {
         "ticker": "267260",
@@ -367,6 +257,149 @@
           ],
           "hold_days": 5
         }
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "sector": "바이오·헬스케어",
+        "price": 1364000,
+        "change_pct_1d": 1.943198804185342,
+        "market_cap": 66166986899456.0,
+        "operating_margin": 0.43622002,
+        "revenue_growth": 0.185,
+        "pe_ratio": null,
+        "drawdown_52w": 0.305852417302799,
+        "rsi": 50.35226918930086,
+        "volume_spike": false,
+        "macd_golden_cross": true,
+        "ma_aligned_up": false,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 107.0,
+        "reasons": [
+          "52주 고점 대비 -31%",
+          "MACD 골든크로스",
+          "영업이익률 44%",
+          "매출 성장 +18%"
+        ],
+        "entry_low": 1328925,
+        "entry_high": 1389054,
+        "target": 1499290,
+        "stoploss": 1288839,
+        "narrative": {
+          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 50 반등 신호",
+          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 31% 떨어진 상태에서 RSI 50로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "44%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
+            },
+            {
+              "label": "매출 성장",
+              "value": "18%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "50",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-31%",
+              "ok": true,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "✓",
+              "ok": true,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 37.5
+            },
+            {
+              "name": "52주 -10~-35%",
+              "points": 15
+            },
+            {
+              "name": "MACD 골든크로스",
+              "points": 10
+            }
+          ],
+          "hold_days": 5
+        },
+        "score_original": 122.0,
+        "news_boost": -15.0,
+        "news_positive": 1,
+        "news_negative": 2,
+        "news_headlines": [
+          {
+            "title": "\"삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓\"-KB",
+            "link": "https://www.hankyung.com/article/2026120979546",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "유상증자"
+            ]
+          },
+          {
+            "title": "“펩타이드 인수땐 매출 7조 간다”…삼성바이오 목표가는 왜 하향? [오늘 나온 보고서]",
+            "link": "https://www.mk.co.kr/news/stock/12229553",
+            "score": 5,
+            "positive": [
+              "인수"
+            ],
+            "negative": []
+          },
+          {
+            "title": "KB증권 “삼성바이오로직스, 6공장 착공 예상보다 늦어져”…목표가 하향",
+            "link": "https://www.mk.co.kr/news/stock/12229541",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "목표가 하향"
+            ]
+          }
+        ]
       },
       {
         "ticker": "032830",
@@ -487,7 +520,7 @@
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 107.0,
+      "score": 122.0,
       "reasons": [
         "영업이익률 74%",
         "매출 성장 +328%"
@@ -569,57 +602,57 @@
         "hold_days": 5
       },
       "quant_score": 195.0,
-      "score_original": 102.0,
-      "news_boost": 5.0,
+      "score_original": 107.0,
+      "news_boost": 15.0,
       "news_positive": 3,
-      "news_negative": 1,
+      "news_negative": 0,
       "news_headlines": [
         {
-          "title": "SKHY And Samsung Look Cheap To This Analyst — SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU’s Math",
-          "link": "https://stocktwits.com/news-articles/markets/equity/skhy-samsung-cheap-analyst-skhynix-reportedly-ai-memory-gpu-math/cN500KvR9uw",
+          "title": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
+          "link": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-signaling-181415776.html",
           "score": 5,
           "positive": [
-            "GPU"
+            "HBM"
           ],
           "negative": []
         },
         {
-          "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
+          "title": "SpaceX’s Million-Satellite Starmind Could Need 480 Million HBM Units, per iM Securities. Good News for Micron",
+          "link": "https://www.tikr.com/blog/spacexs-million-satellite-starmind-could-need-480-million-hbm-units-per-im-securities-good-news-for-micron?ref=yahoofinance&tlnk=yf-261208-r39x3f62",
+          "score": 5,
+          "positive": [
+            "HBM"
+          ],
+          "negative": []
+        },
+        {
+          "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/08/two-ai-semiconductor-giants-one-explosive-growth-story-is-sk-hynix-or-tsmc-the-smarter-buy-for-2027/",
           "score": 5,
           "positive": [
             "Buy"
           ],
           "negative": []
-        },
-        {
-          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-          "score": -10,
-          "positive": [],
-          "negative": [
-            "downgrade"
-          ]
         }
       ]
     },
     "updated_at_iso": "2026-12-08T17:37:49.298028+09:00",
     "updated_at_kst": "2026.12.08 (화) 17:37 KST"
   },
-  "updated_at_iso": "2026-12-08T17:37:49.298028+09:00",
-  "updated_at_kst": "2026.12.08 (화) 17:37 KST",
+  "updated_at_iso": "2026-12-09T09:07:26.050919+09:00",
+  "updated_at_kst": "2026.12.09 (수) 09:07 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 23.26,
+      "vix": 21.83,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-08T11:59:36.208039+09:00",
-    "updated_at_kst": "2026.12.08 (화) 11:59 KST"
+    "updated_at_iso": "2026-12-09T09:07:26.050919+09:00",
+    "updated_at_kst": "2026.12.09 (수) 09:07 KST"
   },
   "futures": {
     "picks": [
