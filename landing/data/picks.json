@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 21.83,
+      "value": 20.73,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -478,7 +478,7 @@
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 112.0,
+      "score": 97.0,
       "reasons": [
         "영업이익률 74%",
         "매출 성장 +328%"
@@ -560,48 +560,57 @@
         "hold_days": 5
       },
       "quant_score": 195.0,
-      "score_original": 102.0,
-      "news_boost": 10.0,
-      "news_positive": 2,
-      "news_negative": 0,
+      "score_original": 112.0,
+      "news_boost": -15.0,
+      "news_positive": 1,
+      "news_negative": 2,
       "news_headlines": [
         {
-          "title": "What Is SK hynix (NasdaqGS:SKHY) Signaling With Its 12 Layer HBM4 Milestone?",
-          "link": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-signaling-181415776.html",
+          "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/",
           "score": 5,
           "positive": [
-            "HBM"
+            "Buy"
           ],
           "negative": []
         },
         {
-          "title": "AI를 핵심으로 둔 SK하이닉스…협력사의 ‘AX 전환’도 돕는다",
-          "link": "https://www.mk.co.kr/news/business/12230067",
+          "title": "Applied Materials vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/09/applied-materials-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/",
           "score": 5,
           "positive": [
-            "협력"
+            "Buy"
           ],
           "negative": []
+        },
+        {
+          "title": "SK hynix Stocks Fall 3.23% as Memory Names Sell Off on AI Spending Doubts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-191926042.html",
+          "score": -10,
+          "positive": [],
+          "negative": [
+            "Sell"
+          ]
         }
       ]
     },
     "updated_at_iso": "2026-12-09T16:59:25.472206+09:00",
     "updated_at_kst": "2026.12.09 (수) 16:59 KST"
   },
-  "updated_at_iso": "2026-12-09T16:59:25.472206+09:00",
-  "updated_at_kst": "2026.12.09 (수) 16:59 KST",
+  "updated_at_iso": "2026-12-10T13:10:46.269869+09:00",
+  "updated_at_kst": "2026.12.10 (목) 13:10 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 21.83,
+      "vix": 20.73,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-09T09:07:26.050919+09:00",
-    "updated_at_kst": "2026.12.09 (수) 09:07 KST"
+    "updated_at_iso": "2026-12-10T13:10:46.269869+09:00",
+    "updated_at_kst": "2026.12.10 (목) 13:10 KST"
   },
   "futures": {
     "picks": [
