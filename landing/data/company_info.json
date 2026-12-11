@@ -4,7 +4,7 @@
     "market": "kr",
     "name": "삼성바이오로직스",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": 1.11,
+    "sector_momentum_5d_pct": 1.38,
     "sector_status": "📈 호조"
   },
   "005930": {
@@ -12,14 +12,8 @@
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": -3.69,
+    "sector_momentum_5d_pct": -4.31,
     "sector_status": "❄️ 부진"
-  },
-  "032830": {
-    "ticker": "032830",
-    "market": "kr",
-    "name": "삼성생명",
-    "sector": "금융"
   },
   "017670": {
     "ticker": "017670",
@@ -27,16 +21,22 @@
     "name": "SK텔레콤",
     "sector": "통신"
   },
+  "032830": {
+    "ticker": "032830",
+    "market": "kr",
+    "name": "삼성생명",
+    "sector": "금융"
+  },
   "196170": {
     "ticker": "196170",
     "market": "kr",
     "name": "알테오젠",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": 1.11,
+    "sector_momentum_5d_pct": 1.38,
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-10T20:35:19+09:00",
+    "generated_at_iso": "2026-12-11T15:36:38+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
