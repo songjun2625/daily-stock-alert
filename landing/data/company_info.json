@@ -1,4 +1,12 @@
 {
+  "005930": {
+    "ticker": "005930",
+    "market": "kr",
+    "name": "삼성전자",
+    "sector": "반도체",
+    "sector_momentum_5d_pct": -4.18,
+    "sector_status": "❄️ 부진"
+  },
   "042700": {
     "ticker": "042700",
     "market": "kr",
@@ -12,14 +20,6 @@
     "market": "kr",
     "name": "HD현대일렉트릭",
     "sector": "전선·전력인프라"
-  },
-  "005930": {
-    "ticker": "005930",
-    "market": "kr",
-    "name": "삼성전자",
-    "sector": "반도체",
-    "sector_momentum_5d_pct": -4.18,
-    "sector_status": "❄️ 부진"
   },
   "000660": {
     "ticker": "000660",
@@ -38,7 +38,7 @@
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-11T21:20:49+09:00",
+    "generated_at_iso": "2026-12-12T15:33:43+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
