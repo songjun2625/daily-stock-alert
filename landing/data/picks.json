@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 23.25,
+      "value": 23.83,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -20,135 +20,6 @@
   },
   "kr": {
     "picks": [
-      {
-        "ticker": "005930",
-        "name": "삼성전자",
-        "sector": "반도체",
-        "price": 175500,
-        "change_pct_1d": -0.22740193291642674,
-        "market_cap": 1142843284389888.0,
-        "operating_margin": 0.46132,
-        "revenue_growth": 1.269,
-        "pe_ratio": null,
-        "drawdown_52w": 0.5069257788088009,
-        "rsi": 39.52635600735409,
-        "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 112.0,
-        "reasons": [
-          "RSI 40(과매도 반등 후보)",
-          "영업이익률 46%",
-          "매출 성장 +127%"
-        ],
-        "entry_low": 168185,
-        "entry_high": 180725,
-        "target": 203715,
-        "stoploss": 159825,
-        "narrative": {
-          "one_liner": "반도체 영업이익률 46% / RSI 40 반등 신호",
-          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 51% 떨어진 상태에서 RSI 40로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "46%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "127%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "40",
-              "ok": true,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-51%",
-              "ok": false,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 37.5
-            },
-            {
-              "name": "RSI 30~45 구간",
-              "points": 20
-            }
-          ],
-          "hold_days": 5
-        },
-        "score_original": 117.0,
-        "news_boost": -5.0,
-        "news_positive": 1,
-        "news_negative": 1,
-        "news_headlines": [
-          {
-            "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-            "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "downgrade"
-            ]
-          },
-          {
-            "title": "마이크론發 주주환원 경쟁…삼전닉스 반등 돌파구 되나",
-            "link": "https://www.hankyung.com/article/202612148544i",
-            "score": 5,
-            "positive": [
-              "주주환원"
-            ],
-            "negative": []
-          }
-        ]
-      },
       {
         "ticker": "267260",
         "name": "HD현대일렉트릭",
@@ -167,7 +38,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 108.0,
+        "score": 113.0,
         "reasons": [
           "영업이익률 25%",
           "매출 성장 +18%"
@@ -247,7 +118,155 @@
             }
           ],
           "hold_days": 5
-        }
+        },
+        "score_original": 108.0,
+        "news_boost": 5.0,
+        "news_positive": 1,
+        "news_negative": 0,
+        "news_headlines": [
+          {
+            "title": "HD현대일렉트릭, 5천919억 투자해 글로벌 전력 인프라 수요 대응",
+            "link": "https://www.yna.co.kr/view/AKR20261215160100003",
+            "score": 5,
+            "positive": [
+              "전력 인프라"
+            ],
+            "negative": []
+          }
+        ]
+      },
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "sector": "반도체",
+        "price": 1191000,
+        "change_pct_1d": 2.2317596566523656,
+        "market_cap": 839861393162240.0,
+        "operating_margin": 0.745,
+        "revenue_growth": 3.279,
+        "pe_ratio": null,
+        "drawdown_52w": 0.5839937127513262,
+        "rsi": 47.401205240007855,
+        "volume_spike": false,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 107.0,
+        "reasons": [
+          "영업이익률 74%",
+          "매출 성장 +328%"
+        ],
+        "entry_low": 1126039,
+        "entry_high": 1237401,
+        "target": 1441564,
+        "stoploss": 1051798,
+        "narrative": {
+          "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
+          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "74%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
+            },
+            {
+              "label": "매출 성장",
+              "value": "328%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "47",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-58%",
+              "ok": false,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 37.5
+            }
+          ],
+          "hold_days": 5
+        },
+        "score_original": 97.0,
+        "news_boost": 10.0,
+        "news_positive": 2,
+        "news_negative": 0,
+        "news_headlines": [
+          {
+            "title": "SK hynix (NasdaqGS:SKHY) Wins Second Straight GSA Award As HBM Push Gains Attention",
+            "link": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-wins-001301859.html",
+            "score": 5,
+            "positive": [
+              "HBM"
+            ],
+            "negative": []
+          },
+          {
+            "title": "HBM Is “One of the Most Complex Semiconductor Products That’s Ever Been Built,” Says Micron’s DeBoer. Rivals Can’t Rush That",
+            "link": "https://www.tikr.com/blog/hbm-is-one-of-the-most-complex-semiconductor-products-thats-ever-been-built-says-microns-deboer-rivals-cant-rush-that?ref=yahoofinance&tlnk=yf-261214-gr64jgxc",
+            "score": 5,
+            "positive": [
+              "HBM"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Apple Used to “Squeeze Component Suppliers.” AI Buyers “Cannot Secure Enough Memory,” per SemiAnalysis. Micron Holds the Leverage Now",
+            "link": "https://www.tikr.com/blog/apple-used-to-squeeze-component-suppliers-ai-buyers-cannot-secure-enough-memory-per-semianalysis-micron-holds-the-leverage-now?ref=yahoofinance&tlnk=yf-261214-g66cxpw4",
+            "score": 5,
+            "positive": [
+              "Buy"
+            ],
+            "negative": []
+          }
+        ]
       },
       {
         "ticker": "207940",
@@ -355,57 +374,58 @@
         }
       },
       {
-        "ticker": "000660",
-        "name": "SK하이닉스",
+        "ticker": "005930",
+        "name": "삼성전자",
         "sector": "반도체",
-        "price": 1191000,
-        "change_pct_1d": 2.2317596566523656,
-        "market_cap": 839861393162240.0,
-        "operating_margin": 0.745,
-        "revenue_growth": 3.279,
+        "price": 175500,
+        "change_pct_1d": -0.22740193291642674,
+        "market_cap": 1142843284389888.0,
+        "operating_margin": 0.46132,
+        "revenue_growth": 1.269,
         "pe_ratio": null,
-        "drawdown_52w": 0.5839937127513262,
-        "rsi": 47.401205240007855,
+        "drawdown_52w": 0.5069257788088009,
+        "rsi": 39.52635600735409,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 97.0,
+        "score": 102.0,
         "reasons": [
-          "영업이익률 74%",
-          "매출 성장 +328%"
+          "RSI 40(과매도 반등 후보)",
+          "영업이익률 46%",
+          "매출 성장 +127%"
         ],
-        "entry_low": 1126039,
-        "entry_high": 1237401,
-        "target": 1441564,
-        "stoploss": 1051798,
+        "entry_low": 168185,
+        "entry_high": 180725,
+        "target": 203715,
+        "stoploss": 159825,
         "narrative": {
-          "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
-          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "반도체 영업이익률 46% / RSI 40 반등 신호",
+          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 51% 떨어진 상태에서 RSI 40로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "74%",
+              "value": "46%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "328%",
+              "value": "127%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "47",
-              "ok": false,
+              "value": "40",
+              "ok": true,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-58%",
+              "value": "-51%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -449,40 +469,26 @@
             {
               "name": "매출 성장 ≥5%",
               "points": 37.5
+            },
+            {
+              "name": "RSI 30~45 구간",
+              "points": 20
             }
           ],
           "hold_days": 5
         },
-        "score_original": 102.0,
-        "news_boost": -5.0,
-        "news_positive": 1,
+        "score_original": 112.0,
+        "news_boost": -10.0,
+        "news_positive": 0,
         "news_negative": 1,
         "news_headlines": [
           {
-            "title": "5 Cheap Tech Stocks to Buy Before the New Year",
-            "link": "https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-nearly-60-061940686.html",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-            "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html",
+            "title": "Samsung Electronics Stocks Edge Lower as Foreign Funds Sell 960 Billion Won",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-edge-lower-165923098.html",
             "score": -10,
             "positive": [],
             "negative": [
-              "downgrade"
+              "Sell"
             ]
           }
         ]
@@ -597,20 +603,20 @@
     "updated_at_iso": "2026-12-14T20:00:36.248375+09:00",
     "updated_at_kst": "2026.12.14 (월) 20:00 KST"
   },
-  "updated_at_iso": "2026-12-14T20:00:36.248375+09:00",
-  "updated_at_kst": "2026.12.14 (월) 20:00 KST",
+  "updated_at_iso": "2026-12-15T19:49:54.827527+09:00",
+  "updated_at_kst": "2026.12.15 (화) 19:49 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 23.25,
+      "vix": 23.83,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-12T15:33:42.389196+09:00",
-    "updated_at_kst": "2026.12.12 (토) 15:33 KST"
+    "updated_at_iso": "2026-12-15T19:49:54.827527+09:00",
+    "updated_at_kst": "2026.12.15 (화) 19:49 KST"
   },
   "futures": {
     "picks": [
