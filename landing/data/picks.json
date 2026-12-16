@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 23.83,
+      "value": 24.61,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -25,20 +25,20 @@
     "updated_at_iso": "2026-12-16T02:03:51.534958+09:00",
     "updated_at_kst": "2026.12.16 (수) 02:03 KST"
   },
-  "updated_at_iso": "2026-12-16T02:03:51.534958+09:00",
-  "updated_at_kst": "2026.12.16 (수) 02:03 KST",
+  "updated_at_iso": "2026-12-16T15:34:38.099408+09:00",
+  "updated_at_kst": "2026.12.16 (수) 15:34 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 23.83,
+      "vix": 24.61,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-15T19:49:54.827527+09:00",
-    "updated_at_kst": "2026.12.15 (화) 19:49 KST"
+    "updated_at_iso": "2026-12-16T15:34:38.099408+09:00",
+    "updated_at_kst": "2026.12.16 (수) 15:34 KST"
   },
   "futures": {
     "picks": [
