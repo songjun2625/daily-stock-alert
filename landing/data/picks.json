@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 24.61,
+      "value": 23.77,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -38,7 +38,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 127.0,
+        "score": 132.0,
         "reasons": [
           "RSI 40(과매도 반등 후보)",
           "영업이익률 46%",
@@ -124,35 +124,160 @@
           ],
           "hold_days": 5
         },
-        "score_original": 117.0,
-        "news_boost": 10.0,
-        "news_positive": 2,
+        "score_original": 127.0,
+        "news_boost": 5.0,
+        "news_positive": 3,
+        "news_negative": 1,
+        "news_headlines": [
+          {
+            "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+            "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64231210/samsung-tsmc-texas-chip-investment?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+            "score": 5,
+            "positive": [
+              "Buy"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Samsung Stocks Rise 1.34% in Seoul as Chip Export Hopes Offset Heavy Foreign Selling",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-rise-1-34-193536887.html",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "Sell"
+            ]
+          },
+          {
+            "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
+            "link": "https://www.hankyung.com/article/202612174959i",
+            "score": 10,
+            "positive": [
+              "수주",
+              "HBM"
+            ],
+            "negative": []
+          }
+        ]
+      },
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "sector": "반도체",
+        "price": 1176000,
+        "change_pct_1d": 1.8181818181818077,
+        "market_cap": 829283828236288.0,
+        "operating_margin": 0.745,
+        "revenue_growth": 3.279,
+        "pe_ratio": null,
+        "drawdown_52w": 0.5892330866461458,
+        "rsi": 46.73268357242424,
+        "volume_spike": false,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 112.0,
+        "reasons": [
+          "영업이익률 74%",
+          "매출 성장 +328%"
+        ],
+        "entry_low": 1112100,
+        "entry_high": 1221643,
+        "target": 1422472,
+        "stoploss": 1039071,
+        "narrative": {
+          "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
+          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 59% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "74%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
+            },
+            {
+              "label": "매출 성장",
+              "value": "328%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "47",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-59%",
+              "ok": false,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 37.5
+            }
+          ],
+          "hold_days": 5
+        },
+        "score_original": 107.0,
+        "news_boost": 5.0,
+        "news_positive": 1,
         "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Samsung Reportedly Moves HBM4E for Nvidia’s Rubin Ultra Up Three Months, to March. Micron’s HBM Share Faces a Faster Rival",
-            "link": "https://www.tikr.com/blog/samsung-reportedly-moves-hbm4e-for-nvidias-rubin-ultra-up-three-months-to-march-microns-hbm-share-faces-a-faster-rival?ref=yahoofinance&tlnk=yf-261215-9wvvvrqq",
+            "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
+            "link": "https://www.tikr.com/blog/micron-and-sk-hynix-stocks-are-absurdly-cheap-now-time-to-buy?ref=yahoofinance&tlnk=yf-261216-qp9f9fmx",
             "score": 5,
             "positive": [
-              "HBM"
+              "Buy"
             ],
             "negative": []
           },
           {
-            "title": "HBM4E Could Bring “53% More Revenue per Stack,” per Shay Boloor. Micron’s Guidance Should Show the Same Lift",
-            "link": "https://www.tikr.com/blog/hbm4e-53-percent-more-revenue-per-stack-micron?ref=yahoofinance&tlnk=yf-261215-j77m5g48",
+            "title": "SK hynix Stocks Rise 1.82% in Seoul as 20 Trillion Won Buyback Nears Completion",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-rise-1-193530494.html",
             "score": 5,
             "positive": [
-              "HBM"
-            ],
-            "negative": []
-          },
-          {
-            "title": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\"",
-            "link": "https://www.hankyung.com/article/202612087525i",
-            "score": 5,
-            "positive": [
-              "주주환원"
+              "Buy"
             ],
             "negative": []
           }
@@ -257,139 +382,6 @@
           ],
           "hold_days": 5
         }
-      },
-      {
-        "ticker": "000660",
-        "name": "SK하이닉스",
-        "sector": "반도체",
-        "price": 1176000,
-        "change_pct_1d": 1.8181818181818077,
-        "market_cap": 829283828236288.0,
-        "operating_margin": 0.745,
-        "revenue_growth": 3.279,
-        "pe_ratio": null,
-        "drawdown_52w": 0.5892330866461458,
-        "rsi": 46.73268357242424,
-        "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 107.0,
-        "reasons": [
-          "영업이익률 74%",
-          "매출 성장 +328%"
-        ],
-        "entry_low": 1112100,
-        "entry_high": 1221643,
-        "target": 1422472,
-        "stoploss": 1039071,
-        "narrative": {
-          "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
-          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 59% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "74%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "328%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "47",
-              "ok": false,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-59%",
-              "ok": false,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 37.5
-            }
-          ],
-          "hold_days": 5
-        },
-        "score_original": 102.0,
-        "news_boost": 5.0,
-        "news_positive": 3,
-        "news_negative": 1,
-        "news_headlines": [
-          {
-            "title": "SK hynix Stocks Fall 3.02% as Japan Packaging Plant Report Meets Seoul Chip Selloff",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-3-174746916.html",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "Sell"
-            ]
-          },
-          {
-            "title": "5 Best Affordable Growth Stocks to Buy for the Next 5 Years",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-affordable-growth-stocks-172101166.html",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth?",
-            "link": "https://finance.yahoo.com/technology/articles/sk-hynixs-hbm-dram-nand-143300702.html",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          }
-        ]
       },
       {
         "ticker": "062040",
@@ -601,20 +593,20 @@
     "updated_at_iso": "2026-12-16T19:19:19.316985+09:00",
     "updated_at_kst": "2026.12.16 (수) 19:19 KST"
   },
-  "updated_at_iso": "2026-12-16T19:19:19.316985+09:00",
-  "updated_at_kst": "2026.12.16 (수) 19:19 KST",
+  "updated_at_iso": "2026-12-17T06:46:00.497896+09:00",
+  "updated_at_kst": "2026.12.17 (목) 06:46 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 24.61,
+      "vix": 23.77,
       "light": "🟡",
       "label": "조심해서 매수",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
     },
-    "updated_at_iso": "2026-12-16T15:34:38.099408+09:00",
-    "updated_at_kst": "2026.12.16 (수) 15:34 KST"
+    "updated_at_iso": "2026-12-17T06:46:00.497896+09:00",
+    "updated_at_kst": "2026.12.17 (목) 06:46 KST"
   },
   "futures": {
     "picks": [
