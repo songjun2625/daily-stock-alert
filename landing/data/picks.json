@@ -21,57 +21,58 @@
   "kr": {
     "picks": [
       {
-        "ticker": "062040",
-        "name": "산일전기",
-        "sector": "전선·전력인프라",
-        "price": 139600,
-        "change_pct_1d": 6.07902735562309,
-        "market_cap": 4265491300352.0,
-        "operating_margin": 0.35575,
-        "revenue_growth": 0.1,
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "sector": "반도체",
+        "price": 1222000,
+        "change_pct_1d": -0.16339869281045694,
+        "market_cap": 861721770065920.0,
+        "operating_margin": 0.745,
+        "revenue_growth": 3.279,
         "pe_ratio": null,
-        "drawdown_52w": 0.5814092953523239,
-        "rsi": 54.799042134072394,
+        "drawdown_52w": 0.5731656733686991,
+        "rsi": 50.159066934915465,
         "volume_spike": false,
         "macd_golden_cross": false,
-        "ma_aligned_up": false,
+        "ma_aligned_up": true,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 110.0,
+        "score": 142.0,
         "reasons": [
-          "영업이익률 36%",
-          "매출 성장 +10%"
+          "5/20일선 정배열 시작",
+          "영업이익률 74%",
+          "매출 성장 +328%"
         ],
-        "entry_low": 131880,
-        "entry_high": 145114,
-        "target": 169377,
-        "stoploss": 123057,
+        "entry_low": 1161800,
+        "entry_high": 1265000,
+        "target": 1454200,
+        "stoploss": 1093000,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 36% / RSI 55 반등 신호",
-          "thesis": "산일전기(062040)는 매출 성장률 10% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 55로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "반도체 영업이익률 74% / RSI 50 반등 신호",
+          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 57% 떨어진 상태에서 RSI 50로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "36%",
+              "value": "74%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "10%",
+              "value": "328%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "55",
+              "value": "50",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-58%",
+              "value": "-57%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -83,8 +84,8 @@
             },
             {
               "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "단기·중기 추세선 모두 상승 시작."
             },
             {
@@ -114,44 +115,80 @@
             },
             {
               "name": "매출 성장 ≥5%",
-              "points": 30.0
+              "points": 37.5
+            },
+            {
+              "name": "5/20일선 정배열",
+              "points": 8
             }
           ],
           "hold_days": 5
-        }
+        },
+        "score_original": 137.0,
+        "news_boost": 5.0,
+        "news_positive": 3,
+        "news_negative": 1,
+        "news_headlines": [
+          {
+            "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
+            "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
+            "score": 5,
+            "positive": [
+              "Buy"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal",
+            "link": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "downgrade"
+            ]
+          },
+          {
+            "title": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY)",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/hbm-shipment-delays-mobile-product-163048772.html",
+            "score": 5,
+            "positive": [
+              "HBM"
+            ],
+            "negative": []
+          }
+        ]
       },
       {
         "ticker": "005930",
         "name": "삼성전자",
         "sector": "반도체",
-        "price": 177600,
-        "change_pct_1d": 2.0689655172413834,
-        "market_cap": 1155867101626368.0,
+        "price": 178200,
+        "change_pct_1d": -0.4469273743016755,
+        "market_cap": 1160425404104704.0,
         "operating_margin": 0.46132,
         "revenue_growth": 1.269,
         "pe_ratio": null,
-        "drawdown_52w": 0.5010257892018335,
-        "rsi": 42.24959436169588,
+        "drawdown_52w": 0.4993400215597054,
+        "rsi": 42.791185426541624,
         "volume_spike": false,
-        "macd_golden_cross": true,
+        "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 109.0,
+        "score": 127.0,
         "reasons": [
-          "RSI 42(과매도 반등 후보)",
-          "MACD 골든크로스",
+          "RSI 43(과매도 반등 후보)",
           "영업이익률 46%",
           "매출 성장 +127%"
         ],
-        "entry_low": 170980,
-        "entry_high": 182329,
-        "target": 203135,
-        "stoploss": 163414,
+        "entry_low": 171995,
+        "entry_high": 182632,
+        "target": 202133,
+        "stoploss": 164904,
         "narrative": {
-          "one_liner": "반도체 영업이익률 46% / RSI 42 반등 신호",
-          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 50% 떨어진 상태에서 RSI 42로 약세 구간(반등 가능) 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+          "one_liner": "반도체 영업이익률 46% / RSI 43 반등 신호",
+          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 50% 떨어진 상태에서 RSI 43로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -167,7 +204,7 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "42",
+              "value": "43",
               "ok": true,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
@@ -179,8 +216,8 @@
             },
             {
               "label": "MACD 골든크로스",
-              "value": "✓",
-              "ok": true,
+              "value": "—",
+              "ok": false,
               "explain": "추세 전환의 첫 신호."
             },
             {
@@ -221,170 +258,76 @@
             {
               "name": "RSI 30~45 구간",
               "points": 20
-            },
-            {
-              "name": "MACD 골든크로스",
-              "points": 10
             }
           ],
           "hold_days": 5
         },
-        "score_original": 119.0,
-        "news_boost": -10.0,
-        "news_positive": 0,
-        "news_negative": 1,
+        "score_original": 117.0,
+        "news_boost": 10.0,
+        "news_positive": 2,
+        "news_negative": 0,
         "news_headlines": [
           {
-            "title": "초고수들 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
-            "link": "https://www.hankyung.com/article/202612175889i",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "사고"
-            ]
+            "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
+            "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
+            "score": 5,
+            "positive": [
+              "Buy"
+            ],
+            "negative": []
+          },
+          {
+            "title": "코스피, 마이크론 주주환원 실망에 보합권…삼전닉스 1%대↓",
+            "link": "https://www.hankyung.com/article/2026121880237",
+            "score": 5,
+            "positive": [
+              "주주환원"
+            ],
+            "negative": []
           }
         ]
       },
       {
-        "ticker": "267260",
-        "name": "HD현대일렉트릭",
-        "sector": "전선·전력인프라",
-        "price": 544000,
-        "change_pct_1d": 2.835538752362954,
-        "market_cap": 19580030287872.0,
-        "operating_margin": 0.25451002,
-        "revenue_growth": 0.185,
+        "ticker": "196170",
+        "name": "알테오젠",
+        "sector": "바이오·헬스케어",
+        "price": 185100,
+        "change_pct_1d": 4.105736782902136,
+        "market_cap": 12860014985216.0,
+        "operating_margin": 0.52961,
+        "revenue_growth": 1.444,
         "pe_ratio": null,
-        "drawdown_52w": 0.614473985985527,
-        "rsi": 58.905436568531066,
+        "drawdown_52w": 0.5354633120559238,
+        "rsi": 50.112974916600855,
         "volume_spike": false,
         "macd_golden_cross": false,
-        "ma_aligned_up": false,
+        "ma_aligned_up": true,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 108.0,
+        "score": 120.0,
         "reasons": [
-          "영업이익률 25%",
-          "매출 성장 +18%"
+          "5/20일선 정배열 시작",
+          "영업이익률 53%",
+          "매출 성장 +144%"
         ],
-        "entry_low": 511438,
-        "entry_high": 567259,
-        "target": 669599,
-        "stoploss": 474223,
+        "entry_low": 178082,
+        "entry_high": 190112,
+        "target": 212168,
+        "stoploss": 170062,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 59 반등 신호",
-          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 59로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "바이오·헬스케어 영업이익률 53% / RSI 50 반등 신호",
+          "thesis": "알테오젠(196170)는 매출 성장률 144% · 영업이익률 53%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 54% 떨어진 상태에서 RSI 50로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "25%",
+              "value": "53%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "18%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "59",
-              "ok": false,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-61%",
-              "ok": false,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 37.5
-            }
-          ],
-          "hold_days": 5
-        }
-      },
-      {
-        "ticker": "000660",
-        "name": "SK하이닉스",
-        "sector": "반도체",
-        "price": 1224000,
-        "change_pct_1d": 4.081632653061229,
-        "market_cap": 863132129951744.0,
-        "operating_margin": 0.745,
-        "revenue_growth": 3.279,
-        "pe_ratio": null,
-        "drawdown_52w": 0.5724670901827231,
-        "rsi": 50.31023060411964,
-        "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 92.0,
-        "reasons": [
-          "영업이익률 74%",
-          "매출 성장 +328%"
-        ],
-        "entry_low": 1161100,
-        "entry_high": 1268929,
-        "target": 1466615,
-        "stoploss": 1089214,
-        "narrative": {
-          "one_liner": "반도체 영업이익률 74% / RSI 50 반등 신호",
-          "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 57% 떨어진 상태에서 RSI 50로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "74%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "328%",
+              "value": "144%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
@@ -396,8 +339,113 @@
             },
             {
               "label": "52주 고점 대비",
-              "value": "-57%",
+              "value": "-54%",
               "ok": false,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "✓",
+              "ok": true,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 37.5
+            },
+            {
+              "name": "5/20일선 정배열",
+              "points": 8
+            }
+          ],
+          "hold_days": 5
+        }
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "sector": "바이오·헬스케어",
+        "price": 1371000,
+        "change_pct_1d": -2.4199288256227747,
+        "market_cap": 66506553556992.0,
+        "operating_margin": 0.43622002,
+        "revenue_growth": 0.185,
+        "pe_ratio": null,
+        "drawdown_52w": 0.30229007633587784,
+        "rsi": 47.63784711687184,
+        "volume_spike": false,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 110.0,
+        "reasons": [
+          "52주 고점 대비 -30%",
+          "영업이익률 44%",
+          "매출 성장 +18%"
+        ],
+        "entry_low": 1329875,
+        "entry_high": 1400375,
+        "target": 1529625,
+        "stoploss": 1282875,
+        "narrative": {
+          "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 48 반등 신호",
+          "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 30% 떨어진 상태에서 RSI 48로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "44%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
+            },
+            {
+              "label": "매출 성장",
+              "value": "18%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "48",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-30%",
+              "ok": true,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
             {
@@ -440,99 +488,70 @@
             {
               "name": "매출 성장 ≥5%",
               "points": 37.5
+            },
+            {
+              "name": "52주 -10~-35%",
+              "points": 15
             }
           ],
           "hold_days": 5
-        },
-        "score_original": 97.0,
-        "news_boost": -5.0,
-        "news_positive": 3,
-        "news_negative": 2,
-        "news_headlines": [
-          {
-            "title": "Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal",
-            "link": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "downgrade"
-            ]
-          },
-          {
-            "title": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hbm-shipment-delays-mobile-product-163048772.html",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Micron Reports Earnings Today. Can AI Demand and Buybacks Lift the Stock?",
-            "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
-            "score": 5,
-            "positive": [
-              "Buy"
-            ],
-            "negative": []
-          }
-        ]
+        }
       }
     ],
     "quant_pick": {
-      "ticker": "196170",
-      "name": "알테오젠",
+      "ticker": "068270",
+      "name": "셀트리온",
       "sector": "바이오·헬스케어",
-      "price": 177100,
-      "change_pct_1d": 0.05649717514124575,
-      "market_cap": 12310856859648.0,
-      "operating_margin": 0.52961,
-      "revenue_growth": 1.444,
+      "price": 209500,
+      "change_pct_1d": -1.87353629976581,
+      "market_cap": 47665521885184.0,
+      "operating_margin": 0.32516998,
+      "revenue_growth": 0.531,
       "pe_ratio": null,
-      "drawdown_52w": 0.5555405324965106,
-      "rsi": 44.44975496503194,
+      "drawdown_52w": 0.11478875187524754,
+      "rsi": 45.678700225679584,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 100.0,
+      "score": 97.0,
       "reasons": [
-        "RSI 44(과매도 반등 후보)",
-        "영업이익률 53%",
-        "매출 성장 +144%"
+        "52주 고점 대비 -11%",
+        "영업이익률 33%",
+        "매출 성장 +53%"
       ],
-      "entry_low": 170122,
-      "entry_high": 182084,
-      "target": 204014,
-      "stoploss": 162148,
+      "entry_low": 204150,
+      "entry_high": 213321,
+      "target": 230135,
+      "stoploss": 198036,
       "narrative": {
-        "one_liner": "바이오·헬스케어 영업이익률 53% / RSI 44 반등 신호",
-        "thesis": "알테오젠(196170)는 매출 성장률 144% · 영업이익률 53%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 56% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "바이오·헬스케어 영업이익률 33% / RSI 46 반등 신호",
+        "thesis": "셀트리온(068270)는 매출 성장률 53% · 영업이익률 33%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 11% 떨어진 상태에서 RSI 46로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "53%",
+            "value": "33%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "144%",
+            "value": "53%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
           {
             "label": "RSI (과매도 지수)",
-            "value": "44",
-            "ok": true,
+            "value": "46",
+            "ok": false,
             "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
           },
           {
             "label": "52주 고점 대비",
-            "value": "-56%",
-            "ok": false,
+            "value": "-11%",
+            "ok": true,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
           {
@@ -566,7 +585,7 @@
             "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
           }
         ],
-        "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+        "risk": "개별 종목 리스크는 시장 전체 흐름과 무관하게 발생할 수 있습니다. 정해둔 손절 라인에 도달하면 즉시 매도해 손실 확대를 막으세요.",
         "score_breakdown": [
           {
             "name": "영업이익률 ≥10%",
@@ -577,19 +596,19 @@
             "points": 37.5
           },
           {
-            "name": "RSI 30~45 구간",
-            "points": 20
+            "name": "52주 -10~-35%",
+            "points": 15
           }
         ],
         "hold_days": 5
       },
       "quant_score": 195.0
     },
-    "updated_at_iso": "2026-12-17T12:34:01.222253+09:00",
-    "updated_at_kst": "2026.12.17 (목) 12:34 KST"
+    "updated_at_iso": "2026-12-18T11:46:37.352404+09:00",
+    "updated_at_kst": "2026.12.18 (금) 11:46 KST"
   },
-  "updated_at_iso": "2026-12-18T03:27:21.265752+09:00",
-  "updated_at_kst": "2026.12.18 (금) 03:27 KST",
+  "updated_at_iso": "2026-12-18T11:46:37.352404+09:00",
+  "updated_at_kst": "2026.12.18 (금) 11:46 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
