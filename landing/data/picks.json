@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 20.56,
+      "value": 18.28,
       "label": "주의",
       "light": "🟡",
       "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
@@ -38,7 +38,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 142.0,
+        "score": 147.0,
         "reasons": [
           "5/20일선 정배열 시작",
           "영업이익률 74%",
@@ -124,14 +124,14 @@
           ],
           "hold_days": 5
         },
-        "score_original": 137.0,
+        "score_original": 142.0,
         "news_boost": 5.0,
-        "news_positive": 3,
-        "news_negative": 1,
+        "news_positive": 1,
+        "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
-            "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
+            "title": "Micron’s Big Stock Buyback Plan Comes With a Catch",
+            "link": "https://www.barrons.com/articles/micron-stock-buybacks-0485b94c?siteid=yhoof2&yptr=yahoo",
             "score": 5,
             "positive": [
               "Buy"
@@ -139,20 +139,11 @@
             "negative": []
           },
           {
-            "title": "Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal",
-            "link": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "downgrade"
-            ]
-          },
-          {
-            "title": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hbm-shipment-delays-mobile-product-163048772.html",
+            "title": "10 Big Funds Bought SK hynix Last Quarter. It’s Down 31% Since. Time to Buy?",
+            "link": "https://www.tikr.com/blog/10-big-funds-bought-sk-hynix-last-quarter-its-down-33-since-time-to-buy?ref=yahoofinance&tlnk=yf-261218-3pfr338x",
             "score": 5,
             "positive": [
-              "HBM"
+              "Buy"
             ],
             "negative": []
           }
@@ -176,7 +167,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 127.0,
+        "score": 137.0,
         "reasons": [
           "RSI 43(과매도 반등 후보)",
           "영업이익률 46%",
@@ -262,14 +253,23 @@
           ],
           "hold_days": 5
         },
-        "score_original": 117.0,
+        "score_original": 127.0,
         "news_boost": 10.0,
         "news_positive": 2,
         "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
-            "link": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
+            "title": "Micron’s Big Stock Buyback Plan Comes With a Catch",
+            "link": "https://www.barrons.com/articles/micron-stock-buybacks-0485b94c?siteid=yhoof2&yptr=yahoo",
+            "score": 5,
+            "positive": [
+              "Buy"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+            "link": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html",
             "score": 5,
             "positive": [
               "Buy"
@@ -607,20 +607,20 @@
     "updated_at_iso": "2026-12-18T11:46:37.352404+09:00",
     "updated_at_kst": "2026.12.18 (금) 11:46 KST"
   },
-  "updated_at_iso": "2026-12-18T11:46:37.352404+09:00",
-  "updated_at_kst": "2026.12.18 (금) 11:46 KST",
+  "updated_at_iso": "2026-12-19T03:08:31.896886+09:00",
+  "updated_at_kst": "2026.12.19 (토) 03:08 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 20.56,
-      "light": "🟡",
-      "label": "조심해서 매수",
-      "summary": "변동성 다소 높음 — 평소의 70% 사이즈로"
+      "vix": 18.28,
+      "light": "🟢",
+      "label": "매수 OK",
+      "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2026-12-18T03:27:21.265752+09:00",
-    "updated_at_kst": "2026.12.18 (금) 03:27 KST"
+    "updated_at_iso": "2026-12-19T03:08:31.896886+09:00",
+    "updated_at_kst": "2026.12.19 (토) 03:08 KST"
   },
   "futures": {
     "picks": [
