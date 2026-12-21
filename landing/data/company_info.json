@@ -4,15 +4,15 @@
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 1.75,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": 3.46,
+    "sector_status": "🔥 강세"
   },
   "068270": {
     "ticker": "068270",
     "market": "kr",
     "name": "셀트리온",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -5.25,
+    "sector_momentum_5d_pct": -5.92,
     "sector_status": "❄️ 부진"
   },
   "207940": {
@@ -20,7 +20,7 @@
     "market": "kr",
     "name": "삼성바이오로직스",
     "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -5.25,
+    "sector_momentum_5d_pct": -5.92,
     "sector_status": "❄️ 부진"
   },
   "267260": {
@@ -34,11 +34,11 @@
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 1.75,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": 3.46,
+    "sector_status": "🔥 강세"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-21T11:43:21+09:00",
+    "generated_at_iso": "2026-12-22T06:41:01+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
