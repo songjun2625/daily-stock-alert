@@ -1,27 +1,17 @@
 {
+  "032830": {
+    "ticker": "032830",
+    "market": "kr",
+    "name": "삼성생명",
+    "sector": "금융"
+  },
   "005930": {
     "ticker": "005930",
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 3.46,
+    "sector_momentum_5d_pct": 3.83,
     "sector_status": "🔥 강세"
-  },
-  "068270": {
-    "ticker": "068270",
-    "market": "kr",
-    "name": "셀트리온",
-    "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -5.92,
-    "sector_status": "❄️ 부진"
-  },
-  "207940": {
-    "ticker": "207940",
-    "market": "kr",
-    "name": "삼성바이오로직스",
-    "sector": "바이오·헬스케어",
-    "sector_momentum_5d_pct": -5.92,
-    "sector_status": "❄️ 부진"
   },
   "267260": {
     "ticker": "267260",
@@ -34,11 +24,19 @@
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 3.46,
+    "sector_momentum_5d_pct": 3.83,
     "sector_status": "🔥 강세"
   },
+  "207940": {
+    "ticker": "207940",
+    "market": "kr",
+    "name": "삼성바이오로직스",
+    "sector": "바이오·헬스케어",
+    "sector_momentum_5d_pct": -3.88,
+    "sector_status": "❄️ 부진"
+  },
   "_meta": {
-    "generated_at_iso": "2026-12-22T06:41:01+09:00",
+    "generated_at_iso": "2026-12-22T13:19:35+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
