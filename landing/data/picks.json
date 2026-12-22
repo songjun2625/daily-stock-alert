@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 17.0,
+      "value": 17.57,
       "label": "안정",
       "light": "🟢",
       "summary": "공포지수 낮아 변동성 안정"
@@ -391,7 +391,7 @@
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 97.0,
+        "score": 82.0,
         "reasons": [
           "RSI 45(과매도 반등 후보)",
           "영업이익률 46%",
@@ -477,14 +477,14 @@
           ],
           "hold_days": 5
         },
-        "score_original": 117.0,
-        "news_boost": -20.0,
-        "news_positive": 2,
-        "news_negative": 3,
+        "score_original": 97.0,
+        "news_boost": -15.0,
+        "news_positive": 1,
+        "news_negative": 2,
         "news_headlines": [
           {
-            "title": "SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-1-192556886.html",
+            "title": "“From Every HBM Customer, We Are Getting Upside Requests,” Says Micron’s CEO. Next Year’s HBM Contracts Should Price Higher",
+            "link": "https://www.tikr.com/blog/from-every-hbm-customer-we-are-getting-upside-requests-says-microns-ceo-next-years-hbm-contracts-should-price-higher?ref=yahoofinance&tlnk=yf-261222-82j46822",
             "score": 5,
             "positive": [
               "HBM"
@@ -492,24 +492,22 @@
             "negative": []
           },
           {
-            "title": "Modexus Is Up 89% in 2026 on Samsung’s $14.5 Billion Buyout. Sell Now, or Wait for $267.35?",
-            "link": "https://www.tikr.com/blog/modexus-is-up-90-in-2026-on-samsungs-14-5-billion-buyout-sell-now-or-wait-for-267-35?ref=yahoofinance&tlnk=yf-261221-pjv6qv2c",
-            "score": -5,
-            "positive": [
-              "Buy"
-            ],
+            "title": "초고수들의 역발상…반등한 현대차·기아 팔고, 하락한 삼전닉스 사고",
+            "link": "https://www.hankyung.com/article/202612224600i",
+            "score": -10,
+            "positive": [],
             "negative": [
-              "Sell"
+              "사고"
             ]
           },
           {
-            "title": "“Sold Out of HBM for Calendar 2027,” Says Micron’s CEO. Samsung’s Faster HBM4E Comes Too Late to Dent It",
-            "link": "https://www.tikr.com/blog/sold-out-of-hbm-for-calendar-2027-says-microns-ceo-samsungs-faster-hbm4e-comes-too-late-to-dent-it?ref=yahoofinance&tlnk=yf-261221-pw3r6whh",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
+            "title": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
+            "link": "https://www.hankyung.com/article/2026122246096",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "규제 강화"
+            ]
           }
         ]
       }
@@ -623,20 +621,20 @@
     "updated_at_iso": "2026-12-22T13:19:31.977919+09:00",
     "updated_at_kst": "2026.12.22 (화) 13:19 KST"
   },
-  "updated_at_iso": "2026-12-22T13:19:31.977919+09:00",
-  "updated_at_kst": "2026.12.22 (화) 13:19 KST",
+  "updated_at_iso": "2026-12-23T04:55:42.058116+09:00",
+  "updated_at_kst": "2026.12.23 (수) 04:55 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 17.0,
+      "vix": 17.57,
       "light": "🟢",
       "label": "매수 OK",
       "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2026-12-22T06:41:00.256968+09:00",
-    "updated_at_kst": "2026.12.22 (화) 06:41 KST"
+    "updated_at_iso": "2026-12-23T04:55:42.058116+09:00",
+    "updated_at_kst": "2026.12.23 (수) 04:55 KST"
   },
   "futures": {
     "picks": [
