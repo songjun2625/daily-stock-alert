@@ -21,71 +21,72 @@
   "kr": {
     "picks": [
       {
-        "ticker": "032830",
-        "name": "삼성생명",
-        "sector": "금융",
-        "price": 278000,
-        "change_pct_1d": -2.1126760563380254,
-        "market_cap": 49921789001728.0,
-        "operating_margin": 0.36351,
-        "revenue_growth": 1.228,
+        "ticker": "035420",
+        "name": "NAVER",
+        "sector": "IT 플랫폼",
+        "price": 156900,
+        "change_pct_1d": 0.7060333761232274,
+        "market_cap": 24546820227072.0,
+        "operating_margin": 0.15973,
+        "revenue_growth": 0.107,
         "pe_ratio": null,
-        "drawdown_52w": 0.44064386317907445,
-        "rsi": 56.83178288710627,
+        "drawdown_52w": 0.4475674283960112,
+        "rsi": 44.1054859903251,
         "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": true,
+        "macd_golden_cross": true,
+        "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 140.0,
+        "score": 109.63,
         "reasons": [
-          "5/20일선 정배열 시작",
-          "영업이익률 36%",
-          "매출 성장 +123%"
+          "RSI 44(과매도 반등 후보)",
+          "MACD 골든크로스",
+          "영업이익률 16%",
+          "매출 성장 +11%"
         ],
-        "entry_low": 267600,
-        "entry_high": 285429,
-        "target": 318115,
-        "stoploss": 255714,
+        "entry_low": 152895,
+        "entry_high": 159761,
+        "target": 172348,
+        "stoploss": 148318,
         "narrative": {
-          "one_liner": "금융 영업이익률 36% / RSI 57 반등 신호",
-          "thesis": "삼성생명(032830)는 매출 성장률 123% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 57로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
+          "one_liner": "IT 플랫폼 영업이익률 16% / RSI 44 반등 신호",
+          "thesis": "NAVER(035420)는 매출 성장률 11% · 영업이익률 16%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 45% 떨어진 상태에서 RSI 44로 약세 구간(반등 가능) 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
-              "value": "36%",
+              "value": "16%",
               "ok": true,
               "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
             },
             {
               "label": "매출 성장",
-              "value": "123%",
+              "value": "11%",
               "ok": true,
               "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "57",
-              "ok": false,
+              "value": "44",
+              "ok": true,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-44%",
+              "value": "-45%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
             {
               "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "추세 전환의 첫 신호."
             },
             {
               "label": "5/20일선 정배열",
-              "value": "✓",
-              "ok": true,
+              "value": "—",
+              "ok": false,
               "explain": "단기·중기 추세선 모두 상승 시작."
             },
             {
@@ -111,15 +112,19 @@
           "score_breakdown": [
             {
               "name": "영업이익률 ≥10%",
-              "points": 62.5
+              "points": 39.9
             },
             {
               "name": "매출 성장 ≥5%",
-              "points": 37.5
+              "points": 32.1
             },
             {
-              "name": "5/20일선 정배열",
-              "points": 8
+              "name": "RSI 30~45 구간",
+              "points": 20
+            },
+            {
+              "name": "MACD 골든크로스",
+              "points": 10
             }
           ],
           "hold_days": 5
@@ -129,32 +134,32 @@
         "ticker": "267260",
         "name": "HD현대일렉트릭",
         "sector": "전선·전력인프라",
-        "price": 553000,
-        "change_pct_1d": -3.1523642732048995,
-        "market_cap": 19903964774400.0,
+        "price": 545000,
+        "change_pct_1d": -1.6245487364620947,
+        "market_cap": 19616023707648.0,
         "operating_margin": 0.25451002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.6080957982536699,
-        "rsi": 58.60128941108638,
+        "drawdown_52w": 0.6137652984597651,
+        "rsi": 56.965350313732,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 113.0,
+        "score": 108.0,
         "reasons": [
           "영업이익률 25%",
           "매출 성장 +18%"
         ],
-        "entry_low": 521638,
-        "entry_high": 575402,
-        "target": 673969,
-        "stoploss": 485795,
+        "entry_low": 518838,
+        "entry_high": 563688,
+        "target": 645912,
+        "stoploss": 488938,
         "narrative": {
-          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 59 반등 신호",
-          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 59로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "전선·전력인프라 영업이익률 25% / RSI 57 반등 신호",
+          "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 57로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -170,7 +175,7 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "59",
+              "value": "57",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
@@ -223,50 +228,135 @@
             }
           ],
           "hold_days": 5
-        },
-        "score_original": 108.0,
-        "news_boost": 5.0,
-        "news_positive": 1,
-        "news_negative": 0,
-        "news_headlines": [
-          {
-            "title": "\"HD현대일렉트릭, 초고압 변압기 증설 효과 기대\"-NH",
-            "link": "https://www.hankyung.com/article/2026122242016",
-            "score": 5,
-            "positive": [
-              "증설"
-            ],
-            "negative": []
-          }
-        ]
+        }
       },
       {
-        "ticker": "000660",
-        "name": "SK하이닉스",
-        "sector": "반도체",
-        "price": 1186000,
-        "change_pct_1d": -4.89174017642342,
-        "market_cap": 836335560556544.0,
-        "operating_margin": 0.745,
-        "revenue_growth": 3.279,
+        "ticker": "032830",
+        "name": "삼성생명",
+        "sector": "금융",
+        "price": 278000,
+        "change_pct_1d": 0.3610108303249149,
+        "market_cap": 49921789001728.0,
+        "operating_margin": 0.36351,
+        "revenue_growth": 1.228,
         "pe_ratio": null,
-        "drawdown_52w": 0.585740170716266,
-        "rsi": 47.237722403745025,
+        "drawdown_52w": 0.44064386317907445,
+        "rsi": 56.7506463732398,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 107.0,
+        "score": 105.0,
+        "reasons": [
+          "영업이익률 36%",
+          "매출 성장 +123%"
+        ],
+        "entry_low": 267300,
+        "entry_high": 285643,
+        "target": 319272,
+        "stoploss": 255071,
+        "narrative": {
+          "one_liner": "금융 영업이익률 36% / RSI 57 반등 신호",
+          "thesis": "삼성생명(032830)는 매출 성장률 123% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 57로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "36%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
+            },
+            {
+              "label": "매출 성장",
+              "value": "123%",
+              "ok": true,
+              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "57",
+              "ok": false,
+              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-44%",
+              "ok": false,
+              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "추세 전환의 첫 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작."
+            },
+            {
+              "label": "거래량 1.5배+",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "외국인 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
+            },
+            {
+              "label": "기관 연속 순매수",
+              "value": "0일",
+              "ok": false,
+              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥10%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥5%",
+              "points": 37.5
+            }
+          ],
+          "hold_days": 5
+        }
+      },
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "sector": "반도체",
+        "price": 1185000,
+        "change_pct_1d": 0.2538071065989911,
+        "market_cap": 835630380613632.0,
+        "operating_margin": 0.745,
+        "revenue_growth": 3.279,
+        "pe_ratio": null,
+        "drawdown_52w": 0.5860894623092541,
+        "rsi": 47.20978376215045,
+        "volume_spike": false,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "foreign_streak": 0,
+        "institution_streak": 0,
+        "earnings_surprise": null,
+        "score": 102.0,
         "reasons": [
           "영업이익률 74%",
           "매출 성장 +328%"
         ],
-        "entry_low": 1128050,
-        "entry_high": 1227393,
-        "target": 1409522,
-        "stoploss": 1061821,
+        "entry_low": 1128650,
+        "entry_high": 1225250,
+        "target": 1402350,
+        "stoploss": 1064250,
         "narrative": {
           "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
           "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 59% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
@@ -338,234 +428,62 @@
             }
           ],
           "hold_days": 5
-        },
-        "score_original": 102.0,
-        "news_boost": 5.0,
-        "news_positive": 1,
-        "news_negative": 0,
-        "news_headlines": [
-          {
-            "title": "SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-1-192556886.html",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          },
-          {
-            "title": "“Sold Out of HBM for Calendar 2027,” Says Micron’s CEO. Samsung’s Faster HBM4E Comes Too Late to Dent It",
-            "link": "https://www.tikr.com/blog/sold-out-of-hbm-for-calendar-2027-says-microns-ceo-samsungs-faster-hbm4e-comes-too-late-to-dent-it?ref=yahoofinance&tlnk=yf-261221-pw3r6whh",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Each HBM Generation Is “an Increasing Headwind to Supply Growth,” Says Micron’s CEO. A DRAM Glut Keeps Receding",
-            "link": "https://www.tikr.com/blog/each-hbm-generation-is-an-increasing-headwind-to-supply-growth-says-microns-ceo-a-dram-glut-keeps-receding?ref=yahoofinance&tlnk=yf-261221-9476m6jp",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          }
-        ]
-      },
-      {
-        "ticker": "005930",
-        "name": "삼성전자",
-        "sector": "반도체",
-        "price": 180100,
-        "change_pct_1d": -2.963362068965514,
-        "market_cap": 1172798131142656.0,
-        "operating_margin": 0.46132,
-        "revenue_growth": 1.269,
-        "pe_ratio": null,
-        "drawdown_52w": 0.4940018960881198,
-        "rsi": 44.827589904805286,
-        "volume_spike": false,
-        "macd_golden_cross": false,
-        "ma_aligned_up": false,
-        "foreign_streak": 0,
-        "institution_streak": 0,
-        "earnings_surprise": null,
-        "score": 82.0,
-        "reasons": [
-          "RSI 45(과매도 반등 후보)",
-          "영업이익률 46%",
-          "매출 성장 +127%"
-        ],
-        "entry_low": 173995,
-        "entry_high": 184461,
-        "target": 203648,
-        "stoploss": 167018,
-        "narrative": {
-          "one_liner": "반도체 영업이익률 46% / RSI 45 반등 신호",
-          "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 49% 떨어진 상태에서 RSI 45로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "46%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
-            },
-            {
-              "label": "매출 성장",
-              "value": "127%",
-              "ok": true,
-              "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "45",
-              "ok": true,
-              "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-49%",
-              "ok": false,
-              "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "추세 전환의 첫 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "—",
-              "ok": false,
-              "explain": "단기·중기 추세선 모두 상승 시작."
-            },
-            {
-              "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "외국인 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "외국인은 시장 방향성을 가장 빠르게 반영."
-            },
-            {
-              "label": "기관 연속 순매수",
-              "value": "0일",
-              "ok": false,
-              "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
-            }
-          ],
-          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥10%",
-              "points": 62.5
-            },
-            {
-              "name": "매출 성장 ≥5%",
-              "points": 37.5
-            },
-            {
-              "name": "RSI 30~45 구간",
-              "points": 20
-            }
-          ],
-          "hold_days": 5
-        },
-        "score_original": 97.0,
-        "news_boost": -15.0,
-        "news_positive": 1,
-        "news_negative": 2,
-        "news_headlines": [
-          {
-            "title": "“From Every HBM Customer, We Are Getting Upside Requests,” Says Micron’s CEO. Next Year’s HBM Contracts Should Price Higher",
-            "link": "https://www.tikr.com/blog/from-every-hbm-customer-we-are-getting-upside-requests-says-microns-ceo-next-years-hbm-contracts-should-price-higher?ref=yahoofinance&tlnk=yf-261222-82j46822",
-            "score": 5,
-            "positive": [
-              "HBM"
-            ],
-            "negative": []
-          },
-          {
-            "title": "초고수들의 역발상…반등한 현대차·기아 팔고, 하락한 삼전닉스 사고",
-            "link": "https://www.hankyung.com/article/202612224600i",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "사고"
-            ]
-          },
-          {
-            "title": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
-            "link": "https://www.hankyung.com/article/2026122246096",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "규제 강화"
-            ]
-          }
-        ]
+        }
       }
     ],
     "quant_pick": {
-      "ticker": "207940",
-      "name": "삼성바이오로직스",
-      "sector": "바이오·헬스케어",
-      "price": 1402000,
-      "change_pct_1d": 2.710622710622701,
-      "market_cap": 68010345758720.0,
-      "operating_margin": 0.43622002,
-      "revenue_growth": 0.185,
+      "ticker": "005930",
+      "name": "삼성전자",
+      "sector": "반도체",
+      "price": 180200,
+      "change_pct_1d": 0.7266629401900593,
+      "market_cap": 1173449355558912.0,
+      "operating_margin": 0.46132,
+      "revenue_growth": 1.269,
       "pe_ratio": null,
-      "drawdown_52w": 0.2865139949109415,
-      "rsi": 51.39762563480726,
+      "drawdown_52w": 0.4937209421159311,
+      "rsi": 45.11756118354279,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 97.0,
+      "score": 107.0,
       "reasons": [
-        "52주 고점 대비 -29%",
-        "영업이익률 44%",
-        "매출 성장 +18%"
+        "영업이익률 46%",
+        "매출 성장 +127%"
       ],
-      "entry_low": 1360575,
-      "entry_high": 1431589,
-      "target": 1561782,
-      "stoploss": 1313232,
+      "entry_low": 174065,
+      "entry_high": 184582,
+      "target": 203863,
+      "stoploss": 167054,
       "narrative": {
-        "one_liner": "바이오·헬스케어 영업이익률 44% / RSI 51 반등 신호",
-        "thesis": "삼성바이오로직스(207940)는 매출 성장률 18% · 영업이익률 44%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 29% 떨어진 상태에서 RSI 51로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "반도체 영업이익률 46% / RSI 45 반등 신호",
+        "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 49% 떨어진 상태에서 RSI 45로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "44%",
+            "value": "46%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "18%",
+            "value": "127%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
           {
             "label": "RSI (과매도 지수)",
-            "value": "51",
+            "value": "45",
             "ok": false,
             "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
           },
           {
             "label": "52주 고점 대비",
-            "value": "-29%",
-            "ok": true,
+            "value": "-49%",
+            "ok": false,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
           {
@@ -599,7 +517,7 @@
             "explain": "연기금·자산운용사 자금 유입은 안정적 상승 동력."
           }
         ],
-        "risk": "개별 종목 리스크는 시장 전체 흐름과 무관하게 발생할 수 있습니다. 정해둔 손절 라인에 도달하면 즉시 매도해 손실 확대를 막으세요.",
+        "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
         "score_breakdown": [
           {
             "name": "영업이익률 ≥10%",
@@ -608,21 +526,32 @@
           {
             "name": "매출 성장 ≥5%",
             "points": 37.5
-          },
-          {
-            "name": "52주 -10~-35%",
-            "points": 15
           }
         ],
         "hold_days": 5
       },
-      "quant_score": 195.0
+      "quant_score": 195.0,
+      "score_original": 102.0,
+      "news_boost": 5.0,
+      "news_positive": 1,
+      "news_negative": 0,
+      "news_headlines": [
+        {
+          "title": "“From Every HBM Customer, We Are Getting Upside Requests,” Says Micron’s CEO. Next Year’s HBM Contracts Should Price Higher",
+          "link": "https://www.tikr.com/blog/from-every-hbm-customer-we-are-getting-upside-requests-says-microns-ceo-next-years-hbm-contracts-should-price-higher?ref=yahoofinance&tlnk=yf-261222-82j46822",
+          "score": 5,
+          "positive": [
+            "HBM"
+          ],
+          "negative": []
+        }
+      ]
     },
-    "updated_at_iso": "2026-12-22T13:19:31.977919+09:00",
-    "updated_at_kst": "2026.12.22 (화) 13:19 KST"
+    "updated_at_iso": "2026-12-23T12:40:46.092754+09:00",
+    "updated_at_kst": "2026.12.23 (수) 12:40 KST"
   },
-  "updated_at_iso": "2026-12-23T04:55:42.058116+09:00",
-  "updated_at_kst": "2026.12.23 (수) 04:55 KST",
+  "updated_at_iso": "2026-12-23T12:40:46.092754+09:00",
+  "updated_at_kst": "2026.12.23 (수) 12:40 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
