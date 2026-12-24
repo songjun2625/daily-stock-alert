@@ -28,12 +28,67 @@
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 1.75,
+    "sector_momentum_5d_pct": 1.59,
+    "sector_status": "📈 호조"
+  },
+  "APP": {
+    "ticker": "APP",
+    "market": "us",
+    "name": "Applovin Corporation",
+    "sector": "Communication Services",
+    "next_earnings": "2027-02-10",
+    "last_earnings_surprise_pct": 6.68,
+    "last_earnings_date": "2026-11-04",
+    "sector_momentum_5d_pct": 6.56,
+    "sector_status": "🔥 강세"
+  },
+  "ASML": {
+    "ticker": "ASML",
+    "market": "us",
+    "name": "ASML Holding N.V. - New York Re",
+    "sector": "Technology",
+    "next_earnings": "2027-01-27",
+    "last_earnings_surprise_pct": 9.86,
+    "last_earnings_date": "2026-10-14",
+    "sector_momentum_5d_pct": 1.41,
+    "sector_status": "📈 호조"
+  },
+  "MSFT": {
+    "ticker": "MSFT",
+    "market": "us",
+    "name": "Microsoft Corporation",
+    "sector": "Technology",
+    "next_earnings": "2027-01-27",
+    "last_earnings_surprise_pct": 3.59,
+    "last_earnings_date": "2026-10-28",
+    "sector_momentum_5d_pct": 1.41,
+    "sector_status": "📈 호조"
+  },
+  "GOOGL": {
+    "ticker": "GOOGL",
+    "market": "us",
+    "name": "Alphabet Inc.",
+    "sector": "Communication Services",
+    "next_earnings": "2027-02-03",
+    "last_earnings_surprise_pct": -29.54,
+    "last_earnings_date": "2026-10-28",
+    "sector_momentum_5d_pct": 6.56,
+    "sector_status": "🔥 강세"
+  },
+  "AAPL": {
+    "ticker": "AAPL",
+    "market": "us",
+    "name": "Apple Inc.",
+    "sector": "Technology",
+    "next_earnings": "2027-01-28",
+    "last_earnings_surprise_pct": 5.8,
+    "last_earnings_date": "2026-11-02",
+    "sector_momentum_5d_pct": 1.41,
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-24T12:44:08+09:00",
-    "tickers_count": 5,
+    "generated_at_iso": "2026-12-25T04:32:12+09:00",
+    "tickers_count": 10,
     "dart_enabled": false
   }
 }

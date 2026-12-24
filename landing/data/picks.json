@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 15.86,
+      "value": 14.82,
       "label": "안정",
       "light": "🟢",
       "summary": "공포지수 낮아 변동성 안정"
@@ -563,20 +563,577 @@
     "updated_at_iso": "2026-12-24T12:44:04.740345+09:00",
     "updated_at_kst": "2026.12.24 (목) 12:44 KST"
   },
-  "updated_at_iso": "2026-12-24T12:44:04.740345+09:00",
-  "updated_at_kst": "2026.12.24 (목) 12:44 KST",
+  "updated_at_iso": "2026-12-25T04:32:08.258843+09:00",
+  "updated_at_kst": "2026.12.25 (금) 04:32 KST",
   "us": {
-    "picks": [],
-    "quant_pick": null,
-    "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
+    "picks": [
+      {
+        "ticker": "APP",
+        "name": "Applovin Corporation",
+        "price": 505.6499938964844,
+        "price_krw": 674173,
+        "change_pct_1d": 1.8449523338396556,
+        "market_cap": 167533002752.0,
+        "operating_margin": 0.77782995,
+        "revenue_growth": 0.555,
+        "pe_ratio": 34.050503,
+        "sector": "Communication Services",
+        "avg_volume": 5578247.15,
+        "rsi": 74.14633236217401,
+        "drawdown_52w": 0.3049484619979596,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "volume_spike": false,
+        "earnings_surprise_pct": 6.68,
+        "score": 127.0,
+        "reasons": [
+          "52주 고점 대비 -30%",
+          "영업이익률 78%",
+          "어닝 서프라이즈 +6.7%"
+        ],
+        "entry_low": 488.56,
+        "entry_high": 517.86,
+        "target": 571.57,
+        "stoploss": 469.03,
+        "narrative": {
+          "one_liner": "Communication Services 영업이익률 78%, 어닝 서프라이즈 +6.7% / RSI 74 반등 신호.",
+          "thesis": "Applovin Corporation는 매출 성장률 56% · 영업이익률 78%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 30% 떨어진 상태에서 RSI 74로 중립 구간이며, 거래량 급증으로 자금 유입이 확인됩니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "78%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+            },
+            {
+              "label": "매출 성장",
+              "value": "56%",
+              "ok": true,
+              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "74",
+              "ok": false,
+              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-30%",
+              "ok": true,
+              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "주가 추세가 반등으로 막 전환되는 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+            },
+            {
+              "label": "거래량 급증",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "어닝 서프라이즈",
+              "value": "+6.7%",
+              "ok": true,
+              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥20%",
+              "points": 62.5
+            },
+            {
+              "name": "매출 성장 ≥10%",
+              "points": 37.5
+            },
+            {
+              "name": "52주 -15~-40%",
+              "points": 15
+            },
+            {
+              "name": "어닝 서프라이즈 +5%↑",
+              "points": 12
+            }
+          ],
+          "hold_days": 5
+        }
+      },
+      {
+        "ticker": "ASML",
+        "name": "ASML Holding N.V. - New York Re",
+        "price": 1344.5400390625,
+        "price_krw": 1792648,
+        "change_pct_1d": -1.4996205563825638,
+        "market_cap": 518209568768.0,
+        "operating_margin": 0.38551998,
+        "revenue_growth": 0.552,
+        "pe_ratio": 33.454594,
+        "sector": "Technology",
+        "avg_volume": 1630865.25,
+        "rsi": 47.163985942072365,
+        "drawdown_52w": 0.3223947073013917,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "volume_spike": false,
+        "earnings_surprise_pct": 9.86,
+        "score": 107.69,
+        "reasons": [
+          "52주 고점 대비 -32%",
+          "영업이익률 39%",
+          "어닝 서프라이즈 +9.9%"
+        ],
+        "entry_low": 1308.26,
+        "entry_high": 1370.46,
+        "target": 1484.49,
+        "stoploss": 1266.79,
+        "narrative": {
+          "one_liner": "Technology 영업이익률 39%, 어닝 서프라이즈 +9.9% / RSI 47 반등 신호.",
+          "thesis": "ASML Holding N.V. - New York Re는 매출 성장률 55% · 영업이익률 39%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 32% 떨어진 상태에서 RSI 47로 중립 구간이며, 거래량 급증으로 자금 유입이 확인됩니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "39%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+            },
+            {
+              "label": "매출 성장",
+              "value": "55%",
+              "ok": true,
+              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "47",
+              "ok": false,
+              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-32%",
+              "ok": true,
+              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "주가 추세가 반등으로 막 전환되는 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+            },
+            {
+              "label": "거래량 급증",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "어닝 서프라이즈",
+              "value": "+9.9%",
+              "ok": true,
+              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+            }
+          ],
+          "risk": "고점 대비 큰 폭 하락한 종목 — 추가 하락 리스크 있음. 손절 라인 엄수.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥20%",
+              "points": 48.2
+            },
+            {
+              "name": "매출 성장 ≥10%",
+              "points": 37.5
+            },
+            {
+              "name": "52주 -15~-40%",
+              "points": 15
+            },
+            {
+              "name": "어닝 서프라이즈 +5%↑",
+              "points": 12
+            }
+          ],
+          "hold_days": 5
+        },
+        "score_original": 112.69,
+        "news_boost": -5.0,
+        "news_positive": 1,
+        "news_negative": 1,
+        "news_headlines": [
+          {
+            "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html",
+            "score": 5,
+            "positive": [
+              "upgrade"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
+            "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
+            "score": -10,
+            "positive": [],
+            "negative": [
+              "trade war"
+            ]
+          }
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": 466.6300048828125,
+        "price_krw": 622148,
+        "change_pct_1d": 1.3950182627360475,
+        "market_cap": 3465285206016.0,
+        "operating_margin": 0.47104,
+        "revenue_growth": 0.188,
+        "pe_ratio": 24.354385,
+        "sector": "Technology",
+        "avg_volume": 27099225.15,
+        "rsi": 49.79481487843235,
+        "drawdown_52w": 0.1588135557787883,
+        "macd_golden_cross": false,
+        "ma_aligned_up": true,
+        "volume_spike": false,
+        "earnings_surprise_pct": 3.59,
+        "score": 105.08,
+        "reasons": [
+          "5/20일선 정배열 시작",
+          "영업이익률 47%"
+        ],
+        "entry_low": 457.23,
+        "entry_high": 473.35,
+        "target": 502.9,
+        "stoploss": 446.48,
+        "narrative": {
+          "one_liner": "Technology 영업이익률 47%, RSI 50 반등 신호.",
+          "thesis": "Microsoft Corporation는 매출 성장률 19% · 영업이익률 47%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 16% 떨어진 상태에서 RSI 50로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "47%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+            },
+            {
+              "label": "매출 성장",
+              "value": "19%",
+              "ok": true,
+              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "50",
+              "ok": false,
+              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-16%",
+              "ok": true,
+              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "주가 추세가 반등으로 막 전환되는 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "✓",
+              "ok": true,
+              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+            },
+            {
+              "label": "거래량 급증",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "어닝 서프라이즈",
+              "value": "+3.6%",
+              "ok": false,
+              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+            }
+          ],
+          "risk": "레버리지·옵션이 아닌 일반 주식이지만, 단기 변동성이 평소보다 클 수 있습니다. 정해둔 손절가에 도달하면 감정 빼고 즉시 매도하세요.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥20%",
+              "points": 58.9
+            },
+            {
+              "name": "매출 성장 ≥10%",
+              "points": 28.2
+            },
+            {
+              "name": "52주 -15~-40%",
+              "points": 15
+            },
+            {
+              "name": "5/20일선 정배열",
+              "points": 8
+            }
+          ],
+          "hold_days": 5
+        },
+        "score_original": 95.08,
+        "news_boost": 10.0,
+        "news_positive": 2,
+        "news_negative": 0,
+        "news_headlines": [
+          {
+            "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+            "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
+            "score": 5,
+            "positive": [
+              "outperform"
+            ],
+            "negative": []
+          },
+          {
+            "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
+            "link": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
+            "score": 5,
+            "positive": [
+              "record high"
+            ],
+            "negative": []
+          }
+        ]
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc.",
+        "price": 292.9100036621094,
+        "price_krw": 390531,
+        "change_pct_1d": 1.2058565657023568,
+        "market_cap": 3601035427840.0,
+        "operating_margin": 0.33321,
+        "revenue_growth": 0.247,
+        "pe_ratio": 15.153131,
+        "sector": "Communication Services",
+        "avg_volume": 34205713.45,
+        "rsi": 56.01878183627382,
+        "drawdown_52w": 0.2710258192161196,
+        "macd_golden_cross": false,
+        "ma_aligned_up": false,
+        "volume_spike": false,
+        "earnings_surprise_pct": -29.54,
+        "score": 93.7,
+        "reasons": [
+          "52주 고점 대비 -27%",
+          "영업이익률 33%"
+        ],
+        "entry_low": 287.23,
+        "entry_high": 296.96,
+        "target": 314.8,
+        "stoploss": 280.75,
+        "narrative": {
+          "one_liner": "Communication Services 영업이익률 33%, RSI 56 반등 신호.",
+          "thesis": "Alphabet Inc.는 매출 성장률 25% · 영업이익률 33%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 27% 떨어진 상태에서 RSI 56로 중립 구간이며, 거래량 급증으로 자금 유입이 확인됩니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "33%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+            },
+            {
+              "label": "매출 성장",
+              "value": "25%",
+              "ok": true,
+              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "56",
+              "ok": false,
+              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-27%",
+              "ok": true,
+              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "주가 추세가 반등으로 막 전환되는 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "—",
+              "ok": false,
+              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+            },
+            {
+              "label": "거래량 급증",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "어닝 서프라이즈",
+              "value": "+-29.5%",
+              "ok": false,
+              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+            }
+          ],
+          "risk": "레버리지·옵션이 아닌 일반 주식이지만, 단기 변동성이 평소보다 클 수 있습니다. 정해둔 손절가에 도달하면 감정 빼고 즉시 매도하세요.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥20%",
+              "points": 41.7
+            },
+            {
+              "name": "매출 성장 ≥10%",
+              "points": 37.0
+            },
+            {
+              "name": "52주 -15~-40%",
+              "points": 15
+            }
+          ],
+          "hold_days": 5
+        }
+      }
+    ],
+    "quant_pick": {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 345.6700134277344,
+      "price_krw": 460875,
+      "change_pct_1d": 0.946184861505639,
+      "market_cap": 5023339642880.0,
+      "operating_margin": 0.33009997,
+      "revenue_growth": 0.117,
+      "pe_ratio": 38.49332,
+      "sector": "Technology",
+      "avg_volume": 43165964.65,
+      "rsi": 53.082266923274204,
+      "drawdown_52w": 0.0358955620306318,
+      "macd_golden_cross": true,
+      "ma_aligned_up": false,
+      "volume_spike": false,
+      "earnings_surprise_pct": 5.8,
+      "score": 80.81,
+      "reasons": [
+        "MACD 골든크로스",
+        "영업이익률 33%",
+        "어닝 서프라이즈 +5.8%"
+      ],
+      "entry_low": 341.16,
+      "entry_high": 348.89,
+      "target": 363.06,
+      "stoploss": 336.01,
+      "narrative": {
+        "one_liner": "Technology 영업이익률 33%, 어닝 서프라이즈 +5.8% / RSI 53 반등 신호.",
+        "thesis": "Apple Inc.는 매출 성장률 12% · 영업이익률 33%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 4% 떨어진 상태에서 RSI 53로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+        "signals": [
+          {
+            "label": "영업이익률",
+            "value": "33%",
+            "ok": true,
+            "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+          },
+          {
+            "label": "매출 성장",
+            "value": "12%",
+            "ok": true,
+            "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+          },
+          {
+            "label": "RSI (과매도 지수)",
+            "value": "53",
+            "ok": false,
+            "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+          },
+          {
+            "label": "52주 고점 대비",
+            "value": "-4%",
+            "ok": false,
+            "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+          },
+          {
+            "label": "MACD 골든크로스",
+            "value": "✓",
+            "ok": true,
+            "explain": "주가 추세가 반등으로 막 전환되는 신호."
+          },
+          {
+            "label": "5/20일선 정배열",
+            "value": "—",
+            "ok": false,
+            "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+          },
+          {
+            "label": "거래량 급증",
+            "value": "—",
+            "ok": false,
+            "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+          },
+          {
+            "label": "어닝 서프라이즈",
+            "value": "+5.8%",
+            "ok": true,
+            "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+          }
+        ],
+        "risk": "레버리지·옵션이 아닌 일반 주식이지만, 단기 변동성이 평소보다 클 수 있습니다. 정해둔 손절가에 도달하면 감정 빼고 즉시 매도하세요.",
+        "score_breakdown": [
+          {
+            "name": "영업이익률 ≥20%",
+            "points": 41.3
+          },
+          {
+            "name": "매출 성장 ≥10%",
+            "points": 17.6
+          },
+          {
+            "name": "MACD 골든크로스",
+            "points": 10
+          },
+          {
+            "name": "어닝 서프라이즈 +5%↑",
+            "points": 12
+          }
+        ],
+        "hold_days": 5
+      },
+      "quant_score": 137.02
+    },
     "traffic_light": {
-      "vix": 15.86,
+      "vix": 14.82,
       "light": "🟢",
       "label": "매수 OK",
       "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2026-12-24T04:36:32.580989+09:00",
-    "updated_at_kst": "2026.12.24 (목) 04:36 KST"
+    "updated_at_iso": "2026-12-25T04:32:08.258843+09:00",
+    "updated_at_kst": "2026.12.25 (금) 04:32 KST"
   },
   "futures": {
     "picks": [
