@@ -1,9 +1,9 @@
 {
-  "035420": {
-    "ticker": "035420",
+  "214450": {
+    "ticker": "214450",
     "market": "kr",
-    "name": "NAVER",
-    "sector": "IT 플랫폼"
+    "name": "파마리서치",
+    "sector": "코스피·코스닥"
   },
   "267260": {
     "ticker": "267260",
@@ -17,24 +17,22 @@
     "name": "삼성생명",
     "sector": "금융"
   },
+  "112610": {
+    "ticker": "112610",
+    "market": "kr",
+    "name": "CS윈드",
+    "sector": "전선·전력인프라"
+  },
   "000660": {
     "ticker": "000660",
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 3.17,
-    "sector_status": "🔥 강세"
-  },
-  "005930": {
-    "ticker": "005930",
-    "market": "kr",
-    "name": "삼성전자",
-    "sector": "반도체",
-    "sector_momentum_5d_pct": 3.17,
-    "sector_status": "🔥 강세"
+    "sector_momentum_5d_pct": 1.75,
+    "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-24T04:36:33+09:00",
+    "generated_at_iso": "2026-12-24T12:44:08+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
