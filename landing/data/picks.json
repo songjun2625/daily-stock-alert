@@ -24,14 +24,14 @@
         "ticker": "214450",
         "name": "파마리서치",
         "sector": "코스피·코스닥",
-        "price": 225000,
-        "change_pct_1d": -1.9607843137254943,
-        "market_cap": 2337670692864.0,
+        "price": 223000,
+        "change_pct_1d": -2.8322440087146017,
+        "market_cap": 2316891586560.0,
         "operating_margin": 0.37074003,
         "revenue_growth": 0.267,
         "pe_ratio": null,
-        "drawdown_52w": 0.5786516853932584,
-        "rsi": 34.66844230407543,
+        "drawdown_52w": 0.5823970037453183,
+        "rsi": 33.822076293100935,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -40,17 +40,17 @@
         "earnings_surprise": null,
         "score": 110.0,
         "reasons": [
-          "RSI 35(과매도 반등 후보)",
+          "RSI 34(과매도 반등 후보)",
           "영업이익률 37%",
           "매출 성장 +27%"
         ],
-        "entry_low": 217800,
-        "entry_high": 230143,
-        "target": 252772,
-        "stoploss": 209571,
+        "entry_low": 215625,
+        "entry_high": 228268,
+        "target": 251447,
+        "stoploss": 207196,
         "narrative": {
-          "one_liner": "코스피·코스닥 영업이익률 37% / RSI 35 반등 신호",
-          "thesis": "파마리서치(214450)는 매출 성장률 27% · 영업이익률 37%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 35로 과매도(반등 임박) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "코스피·코스닥 영업이익률 37% / RSI 34 반등 신호",
+          "thesis": "파마리서치(214450)는 매출 성장률 27% · 영업이익률 37%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 58% 떨어진 상태에서 RSI 34로 과매도(반등 임박) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -66,7 +66,7 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "35",
+              "value": "34",
               "ok": true,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
@@ -129,14 +129,14 @@
         "ticker": "267260",
         "name": "HD현대일렉트릭",
         "sector": "전선·전력인프라",
-        "price": 553000,
-        "change_pct_1d": 0.5454545454545379,
-        "market_cap": 19903964774400.0,
+        "price": 552000,
+        "change_pct_1d": 0.363636363636366,
+        "market_cap": 19867973451776.0,
         "operating_margin": 0.25451002,
         "revenue_growth": 0.185,
         "pe_ratio": null,
-        "drawdown_52w": 0.6080957982536699,
-        "rsi": 58.44037571118085,
+        "drawdown_52w": 0.6088044857794318,
+        "rsi": 58.284038562040344,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -148,10 +148,10 @@
           "영업이익률 25%",
           "매출 성장 +18%"
         ],
-        "entry_low": 529838,
-        "entry_high": 569545,
-        "target": 642341,
-        "stoploss": 503366,
+        "entry_low": 528538,
+        "entry_high": 568759,
+        "target": 642499,
+        "stoploss": 501723,
         "narrative": {
           "one_liner": "전선·전력인프라 영업이익률 25% / RSI 58 반등 신호",
           "thesis": "HD현대일렉트릭(267260)는 매출 성장률 18% · 영업이익률 25%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 58로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
@@ -229,14 +229,14 @@
         "ticker": "032830",
         "name": "삼성생명",
         "sector": "금융",
-        "price": 276000,
-        "change_pct_1d": -1.6042780748663055,
-        "market_cap": 49562639138816.0,
+        "price": 278000,
+        "change_pct_1d": -0.89126559714795,
+        "market_cap": 49921789001728.0,
         "operating_margin": 0.36351,
         "revenue_growth": 1.228,
         "pe_ratio": null,
-        "drawdown_52w": 0.44466800804828976,
-        "rsi": 55.42306365255828,
+        "drawdown_52w": 0.44064386317907445,
+        "rsi": 56.389154964140374,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -248,13 +248,13 @@
           "영업이익률 36%",
           "매출 성장 +123%"
         ],
-        "entry_low": 265575,
-        "entry_high": 283446,
-        "target": 316210,
-        "stoploss": 253661,
+        "entry_low": 267575,
+        "entry_high": 285446,
+        "target": 318210,
+        "stoploss": 255661,
         "narrative": {
-          "one_liner": "금융 영업이익률 36% / RSI 55 반등 신호",
-          "thesis": "삼성생명(032830)는 매출 성장률 123% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 55로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+          "one_liner": "금융 영업이익률 36% / RSI 56 반등 신호",
+          "thesis": "삼성생명(032830)는 매출 성장률 123% · 영업이익률 36%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 56로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -270,7 +270,7 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "55",
+              "value": "56",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
@@ -329,14 +329,14 @@
         "ticker": "112610",
         "name": "CS윈드",
         "sector": "전선·전력인프라",
-        "price": 42900,
-        "change_pct_1d": -0.8092485549133,
-        "market_cap": 1785190154240.0,
+        "price": 42800,
+        "change_pct_1d": -1.0404624277456698,
+        "market_cap": 1781028880384.0,
         "operating_margin": 0.10885999,
         "revenue_growth": 0.135,
         "pe_ratio": null,
-        "drawdown_52w": 0.44213263979193757,
-        "rsi": 50.994799667433185,
+        "drawdown_52w": 0.4434330299089727,
+        "rsi": 50.64794635892712,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
@@ -348,10 +348,10 @@
           "영업이익률 11%",
           "매출 성장 +14%"
         ],
-        "entry_low": 41580,
-        "entry_high": 43843,
-        "target": 47992,
-        "stoploss": 40071,
+        "entry_low": 41472,
+        "entry_high": 43748,
+        "target": 47921,
+        "stoploss": 39955,
         "narrative": {
           "one_liner": "전선·전력인프라 영업이익률 11% / RSI 51 반등 신호",
           "thesis": "CS윈드(112610)는 매출 성장률 14% · 영업이익률 11%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 51로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
@@ -427,57 +427,57 @@
       }
     ],
     "quant_pick": {
-      "ticker": "000660",
-      "name": "SK하이닉스",
+      "ticker": "005930",
+      "name": "삼성전자",
       "sector": "반도체",
-      "price": 1178000,
-      "change_pct_1d": 0.0849617672047609,
-      "market_cap": 830694188122112.0,
-      "operating_margin": 0.745,
-      "revenue_growth": 3.279,
+      "price": 183700,
+      "change_pct_1d": 1.6039823008849652,
+      "market_cap": 1196241002168320.0,
+      "operating_margin": 0.46132,
+      "revenue_growth": 1.269,
       "pe_ratio": null,
-      "drawdown_52w": 0.5885345034601699,
-      "rsi": 46.66315897904674,
+      "drawdown_52w": 0.48388759840302265,
+      "rsi": 47.710233566604096,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 97.0,
+      "score": 112.0,
       "reasons": [
-        "영업이익률 74%",
-        "매출 성장 +328%"
+        "영업이익률 46%",
+        "매출 성장 +127%"
       ],
-      "entry_low": 1128850,
-      "entry_high": 1213107,
-      "target": 1367578,
-      "stoploss": 1072679,
+      "entry_low": 178460,
+      "entry_high": 187443,
+      "target": 203912,
+      "stoploss": 172471,
       "narrative": {
-        "one_liner": "반도체 영업이익률 74% / RSI 47 반등 신호",
-        "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 59% 떨어진 상태에서 RSI 47로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "반도체 영업이익률 46% / RSI 48 반등 신호",
+        "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 48% 떨어진 상태에서 RSI 48로 중립 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "74%",
+            "value": "46%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "328%",
+            "value": "127%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
           {
             "label": "RSI (과매도 지수)",
-            "value": "47",
+            "value": "48",
             "ok": false,
             "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
           },
           {
             "label": "52주 고점 대비",
-            "value": "-59%",
+            "value": "-48%",
             "ok": false,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
@@ -527,13 +527,13 @@
       },
       "quant_score": 195.0,
       "score_original": 102.0,
-      "news_boost": -5.0,
-      "news_positive": 1,
-      "news_negative": 1,
+      "news_boost": 10.0,
+      "news_positive": 2,
+      "news_negative": 0,
       "news_headlines": [
         {
-          "title": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
-          "link": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-lines-up-10b-for-ai-and-chips-push/cNdkXw3Ra74",
+          "title": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+          "link": "https://247wallst.com/investing/2026/12/24/memory-buyers-are-reportedly-signing-7-year-deals-and-micron-stock-is-still-36-off-its-high/",
           "score": 5,
           "positive": [
             "Buy"
@@ -541,30 +541,21 @@
           "negative": []
         },
         {
-          "title": "SK Hynix Says Its AI Memory Is Sold Out for 3 Years. Here's How U.S. Investors Can Actually Buy the Stock.",
-          "link": "https://www.fool.com/investing/2026/12/23/sk-hynix-says-its-ai-memory-is-sold-out-for-3-years-here-s-how-u-s-investors-can-actually-buy-the-stock/",
+          "title": "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+          "link": "https://www.hankyung.com/article/202612240157i",
           "score": 5,
           "positive": [
-            "Buy"
+            "수주"
           ],
           "negative": []
-        },
-        {
-          "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-sk-hynix-rebounding-185410378.html",
-          "score": -10,
-          "positive": [],
-          "negative": [
-            "Sell"
-          ]
         }
       ]
     },
-    "updated_at_iso": "2026-12-24T12:44:04.740345+09:00",
-    "updated_at_kst": "2026.12.24 (목) 12:44 KST"
+    "updated_at_iso": "2026-12-25T12:25:04.870829+09:00",
+    "updated_at_kst": "2026.12.25 (금) 12:25 KST"
   },
-  "updated_at_iso": "2026-12-25T04:32:08.258843+09:00",
-  "updated_at_kst": "2026.12.25 (금) 04:32 KST",
+  "updated_at_iso": "2026-12-25T12:25:04.870829+09:00",
+  "updated_at_kst": "2026.12.25 (금) 12:25 KST",
   "us": {
     "picks": [
       {
@@ -688,7 +679,7 @@
         "ma_aligned_up": false,
         "volume_spike": false,
         "earnings_surprise_pct": 9.86,
-        "score": 107.69,
+        "score": 112.69,
         "reasons": [
           "52주 고점 대비 -32%",
           "영업이익률 39%",
@@ -772,10 +763,10 @@
           ],
           "hold_days": 5
         },
-        "score_original": 112.69,
-        "news_boost": -5.0,
+        "score_original": 107.69,
+        "news_boost": 5.0,
         "news_positive": 1,
-        "news_negative": 1,
+        "news_negative": 0,
         "news_headlines": [
           {
             "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
@@ -785,15 +776,6 @@
               "upgrade"
             ],
             "negative": []
-          },
-          {
-            "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-            "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html",
-            "score": -10,
-            "positive": [],
-            "negative": [
-              "trade war"
-            ]
           }
         ]
       },
@@ -815,7 +797,7 @@
         "ma_aligned_up": true,
         "volume_spike": false,
         "earnings_surprise_pct": 3.59,
-        "score": 105.08,
+        "score": 110.08,
         "reasons": [
           "5/20일선 정배열 시작",
           "영업이익률 47%"
@@ -898,23 +880,14 @@
           ],
           "hold_days": 5
         },
-        "score_original": 95.08,
-        "news_boost": 10.0,
-        "news_positive": 2,
+        "score_original": 105.08,
+        "news_boost": 5.0,
+        "news_positive": 1,
         "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
-            "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html",
-            "score": 5,
-            "positive": [
-              "outperform"
-            ],
-            "negative": []
-          },
-          {
-            "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
-            "link": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
+            "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
             "score": 5,
             "positive": [
               "record high"
@@ -941,7 +914,7 @@
         "ma_aligned_up": false,
         "volume_spike": false,
         "earnings_surprise_pct": -29.54,
-        "score": 93.7,
+        "score": 98.7,
         "reasons": [
           "52주 고점 대비 -27%",
           "영업이익률 33%"
@@ -1019,7 +992,22 @@
             }
           ],
           "hold_days": 5
-        }
+        },
+        "score_original": 93.7,
+        "news_boost": 5.0,
+        "news_positive": 1,
+        "news_negative": 0,
+        "news_headlines": [
+          {
+            "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
+            "score": 5,
+            "positive": [
+              "record high"
+            ],
+            "negative": []
+          }
+        ]
       }
     ],
     "quant_pick": {
@@ -1040,7 +1028,7 @@
       "ma_aligned_up": false,
       "volume_spike": false,
       "earnings_surprise_pct": 5.8,
-      "score": 80.81,
+      "score": 85.81,
       "reasons": [
         "MACD 골든크로스",
         "영업이익률 33%",
@@ -1124,7 +1112,22 @@
         ],
         "hold_days": 5
       },
-      "quant_score": 137.02
+      "quant_score": 137.02,
+      "score_original": 80.81,
+      "news_boost": 5.0,
+      "news_positive": 1,
+      "news_negative": 0,
+      "news_headlines": [
+        {
+          "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+          "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/",
+          "score": 5,
+          "positive": [
+            "upgrade"
+          ],
+          "negative": []
+        }
+      ]
     },
     "traffic_light": {
       "vix": 14.82,

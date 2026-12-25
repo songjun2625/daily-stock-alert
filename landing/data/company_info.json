@@ -23,10 +23,10 @@
     "name": "CS윈드",
     "sector": "전선·전력인프라"
   },
-  "000660": {
-    "ticker": "000660",
+  "005930": {
+    "ticker": "005930",
     "market": "kr",
-    "name": "SK하이닉스",
+    "name": "삼성전자",
     "sector": "반도체",
     "sector_momentum_5d_pct": 1.59,
     "sector_status": "📈 호조"
@@ -87,7 +87,7 @@
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-25T04:32:12+09:00",
+    "generated_at_iso": "2026-12-25T12:25:10+09:00",
     "tickers_count": 10,
     "dart_enabled": false
   }
