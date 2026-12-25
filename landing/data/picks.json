@@ -554,22 +554,22 @@
     "updated_at_iso": "2026-12-25T12:25:04.870829+09:00",
     "updated_at_kst": "2026.12.25 (금) 12:25 KST"
   },
-  "updated_at_iso": "2026-12-25T12:25:04.870829+09:00",
-  "updated_at_kst": "2026.12.25 (금) 12:25 KST",
+  "updated_at_iso": "2026-12-26T04:20:01.886300+09:00",
+  "updated_at_kst": "2026.12.26 (토) 04:20 KST",
   "us": {
     "picks": [
       {
         "ticker": "APP",
         "name": "Applovin Corporation",
         "price": 505.6499938964844,
-        "price_krw": 674173,
+        "price_krw": 677151,
         "change_pct_1d": 1.8449523338396556,
         "market_cap": 167533002752.0,
         "operating_margin": 0.77782995,
         "revenue_growth": 0.555,
         "pe_ratio": 34.050503,
         "sector": "Communication Services",
-        "avg_volume": 5578247.15,
+        "avg_volume": 5587175.0,
         "rsi": 74.14633236217401,
         "drawdown_52w": 0.3049484619979596,
         "macd_golden_cross": false,
@@ -665,16 +665,16 @@
         "ticker": "ASML",
         "name": "ASML Holding N.V. - New York Re",
         "price": 1344.5400390625,
-        "price_krw": 1792648,
+        "price_krw": 1800568,
         "change_pct_1d": -1.4996205563825638,
         "market_cap": 518209568768.0,
         "operating_margin": 0.38551998,
         "revenue_growth": 0.552,
-        "pe_ratio": 33.454594,
+        "pe_ratio": 33.084156,
         "sector": "Technology",
-        "avg_volume": 1630865.25,
-        "rsi": 47.163985942072365,
-        "drawdown_52w": 0.3223947073013917,
+        "avg_volume": 1634835.0,
+        "rsi": 47.163985943248164,
+        "drawdown_52w": 0.3223947489873576,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "volume_spike": false,
@@ -762,159 +762,27 @@
             }
           ],
           "hold_days": 5
-        },
-        "score_original": 107.69,
-        "news_boost": 5.0,
-        "news_positive": 1,
-        "news_negative": 0,
-        "news_headlines": [
-          {
-            "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html",
-            "score": 5,
-            "positive": [
-              "upgrade"
-            ],
-            "negative": []
-          }
-        ]
-      },
-      {
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation",
-        "price": 466.6300048828125,
-        "price_krw": 622148,
-        "change_pct_1d": 1.3950182627360475,
-        "market_cap": 3465285206016.0,
-        "operating_margin": 0.47104,
-        "revenue_growth": 0.188,
-        "pe_ratio": 24.354385,
-        "sector": "Technology",
-        "avg_volume": 27099225.15,
-        "rsi": 49.79481487843235,
-        "drawdown_52w": 0.1588135557787883,
-        "macd_golden_cross": false,
-        "ma_aligned_up": true,
-        "volume_spike": false,
-        "earnings_surprise_pct": 3.59,
-        "score": 110.08,
-        "reasons": [
-          "5/20일선 정배열 시작",
-          "영업이익률 47%"
-        ],
-        "entry_low": 457.23,
-        "entry_high": 473.35,
-        "target": 502.9,
-        "stoploss": 446.48,
-        "narrative": {
-          "one_liner": "Technology 영업이익률 47%, RSI 50 반등 신호.",
-          "thesis": "Microsoft Corporation는 매출 성장률 19% · 영업이익률 47%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 16% 떨어진 상태에서 RSI 50로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
-          "signals": [
-            {
-              "label": "영업이익률",
-              "value": "47%",
-              "ok": true,
-              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
-            },
-            {
-              "label": "매출 성장",
-              "value": "19%",
-              "ok": true,
-              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
-            },
-            {
-              "label": "RSI (과매도 지수)",
-              "value": "50",
-              "ok": false,
-              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
-            },
-            {
-              "label": "52주 고점 대비",
-              "value": "-16%",
-              "ok": true,
-              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
-            },
-            {
-              "label": "MACD 골든크로스",
-              "value": "—",
-              "ok": false,
-              "explain": "주가 추세가 반등으로 막 전환되는 신호."
-            },
-            {
-              "label": "5/20일선 정배열",
-              "value": "✓",
-              "ok": true,
-              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
-            },
-            {
-              "label": "거래량 급증",
-              "value": "—",
-              "ok": false,
-              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
-            },
-            {
-              "label": "어닝 서프라이즈",
-              "value": "+3.6%",
-              "ok": false,
-              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
-            }
-          ],
-          "risk": "레버리지·옵션이 아닌 일반 주식이지만, 단기 변동성이 평소보다 클 수 있습니다. 정해둔 손절가에 도달하면 감정 빼고 즉시 매도하세요.",
-          "score_breakdown": [
-            {
-              "name": "영업이익률 ≥20%",
-              "points": 58.9
-            },
-            {
-              "name": "매출 성장 ≥10%",
-              "points": 28.2
-            },
-            {
-              "name": "52주 -15~-40%",
-              "points": 15
-            },
-            {
-              "name": "5/20일선 정배열",
-              "points": 8
-            }
-          ],
-          "hold_days": 5
-        },
-        "score_original": 105.08,
-        "news_boost": 5.0,
-        "news_positive": 1,
-        "news_negative": 0,
-        "news_headlines": [
-          {
-            "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
-            "score": 5,
-            "positive": [
-              "record high"
-            ],
-            "negative": []
-          }
-        ]
+        }
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
         "price": 292.9100036621094,
-        "price_krw": 390531,
+        "price_krw": 392256,
         "change_pct_1d": 1.2058565657023568,
         "market_cap": 3601035427840.0,
         "operating_margin": 0.33321,
         "revenue_growth": 0.247,
-        "pe_ratio": 15.153131,
+        "pe_ratio": 15.295562,
         "sector": "Communication Services",
-        "avg_volume": 34205713.45,
-        "rsi": 56.01878183627382,
+        "avg_volume": 34209410.0,
+        "rsi": 56.01878187618252,
         "drawdown_52w": 0.2710258192161196,
         "macd_golden_cross": false,
         "ma_aligned_up": false,
         "volume_spike": false,
         "earnings_surprise_pct": -29.54,
-        "score": 98.7,
+        "score": 103.7,
         "reasons": [
           "52주 고점 대비 -27%",
           "영업이익률 33%"
@@ -994,35 +862,138 @@
           "hold_days": 5
         },
         "score_original": 93.7,
-        "news_boost": 5.0,
-        "news_positive": 1,
+        "news_boost": 10.0,
+        "news_positive": 2,
         "news_negative": 0,
         "news_headlines": [
           {
-            "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-            "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/",
-            "score": 5,
+            "title": "NIQ Q3: Google Partnership and a New Buyback",
+            "link": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/",
+            "score": 10,
             "positive": [
-              "record high"
+              "buyback",
+              "partnership"
             ],
             "negative": []
           }
         ]
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "price": 466.6300048828125,
+        "price_krw": 624897,
+        "change_pct_1d": 1.3950182627360475,
+        "market_cap": 3465285206016.0,
+        "operating_margin": 0.47104,
+        "revenue_growth": 0.188,
+        "pe_ratio": 24.354385,
+        "sector": "Technology",
+        "avg_volume": 27101280.0,
+        "rsi": 49.79481487843838,
+        "drawdown_52w": 0.1588135557787883,
+        "macd_golden_cross": false,
+        "ma_aligned_up": true,
+        "volume_spike": false,
+        "earnings_surprise_pct": 3.59,
+        "score": 95.08,
+        "reasons": [
+          "5/20일선 정배열 시작",
+          "영업이익률 47%"
+        ],
+        "entry_low": 457.22,
+        "entry_high": 473.35,
+        "target": 502.92,
+        "stoploss": 446.47,
+        "narrative": {
+          "one_liner": "Technology 영업이익률 47%, RSI 50 반등 신호.",
+          "thesis": "Microsoft Corporation는 매출 성장률 19% · 영업이익률 47%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 16% 떨어진 상태에서 RSI 50로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
+          "signals": [
+            {
+              "label": "영업이익률",
+              "value": "47%",
+              "ok": true,
+              "explain": "매출 100원 중 이만큼이 이익. 20% 이상이면 돈 잘 버는 회사로 분류."
+            },
+            {
+              "label": "매출 성장",
+              "value": "19%",
+              "ok": true,
+              "explain": "전년 대비 매출이 얼마나 늘었는지. 10% 이상이면 성장 회사."
+            },
+            {
+              "label": "RSI (과매도 지수)",
+              "value": "50",
+              "ok": false,
+              "explain": "낮을수록 과매도 → 반등 가능성↑. 30~45 구간이 스윙에 좋은 진입대."
+            },
+            {
+              "label": "52주 고점 대비",
+              "value": "-16%",
+              "ok": true,
+              "explain": "좋은 회사가 고점 대비 -15~-40% 빠졌으면 '세일 중'."
+            },
+            {
+              "label": "MACD 골든크로스",
+              "value": "—",
+              "ok": false,
+              "explain": "주가 추세가 반등으로 막 전환되는 신호."
+            },
+            {
+              "label": "5/20일선 정배열",
+              "value": "✓",
+              "ok": true,
+              "explain": "단기·중기 추세선 모두 상승 시작 → 추세 전환 확정."
+            },
+            {
+              "label": "거래량 급증",
+              "value": "—",
+              "ok": false,
+              "explain": "5일 평균 대비 2배+ 거래 → 큰손 자금 유입."
+            },
+            {
+              "label": "어닝 서프라이즈",
+              "value": "+3.6%",
+              "ok": false,
+              "explain": "최근 분기 EPS가 컨센서스보다 +5% 이상 상회하면 모멘텀."
+            }
+          ],
+          "risk": "레버리지·옵션이 아닌 일반 주식이지만, 단기 변동성이 평소보다 클 수 있습니다. 정해둔 손절가에 도달하면 감정 빼고 즉시 매도하세요.",
+          "score_breakdown": [
+            {
+              "name": "영업이익률 ≥20%",
+              "points": 58.9
+            },
+            {
+              "name": "매출 성장 ≥10%",
+              "points": 28.2
+            },
+            {
+              "name": "52주 -15~-40%",
+              "points": 15
+            },
+            {
+              "name": "5/20일선 정배열",
+              "points": 8
+            }
+          ],
+          "hold_days": 5
+        }
       }
     ],
     "quant_pick": {
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "price": 345.6700134277344,
-      "price_krw": 460875,
+      "price_krw": 462911,
       "change_pct_1d": 0.946184861505639,
       "market_cap": 5023339642880.0,
       "operating_margin": 0.33009997,
       "revenue_growth": 0.117,
       "pe_ratio": 38.49332,
       "sector": "Technology",
-      "avg_volume": 43165964.65,
-      "rsi": 53.082266923274204,
+      "avg_volume": 43168245.0,
+      "rsi": 53.082266929711544,
       "drawdown_52w": 0.0358955620306318,
       "macd_golden_cross": true,
       "ma_aligned_up": false,
@@ -1135,8 +1106,8 @@
       "label": "매수 OK",
       "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2026-12-25T04:32:08.258843+09:00",
-    "updated_at_kst": "2026.12.25 (금) 04:32 KST"
+    "updated_at_iso": "2026-12-26T04:20:01.886300+09:00",
+    "updated_at_kst": "2026.12.26 (토) 04:20 KST"
   },
   "futures": {
     "picks": [
