@@ -1,9 +1,25 @@
 {
-  "214450": {
-    "ticker": "214450",
+  "112610": {
+    "ticker": "112610",
     "market": "kr",
-    "name": "파마리서치",
-    "sector": "코스피·코스닥"
+    "name": "CS윈드",
+    "sector": "전선·전력인프라"
+  },
+  "000660": {
+    "ticker": "000660",
+    "market": "kr",
+    "name": "SK하이닉스",
+    "sector": "반도체",
+    "sector_momentum_5d_pct": 0.49,
+    "sector_status": "➡️ 보합"
+  },
+  "042700": {
+    "ticker": "042700",
+    "market": "kr",
+    "name": "한미반도체",
+    "sector": "반도체",
+    "sector_momentum_5d_pct": 0.49,
+    "sector_status": "➡️ 보합"
   },
   "267260": {
     "ticker": "267260",
@@ -11,25 +27,13 @@
     "name": "HD현대일렉트릭",
     "sector": "전선·전력인프라"
   },
-  "032830": {
-    "ticker": "032830",
-    "market": "kr",
-    "name": "삼성생명",
-    "sector": "금융"
-  },
-  "112610": {
-    "ticker": "112610",
-    "market": "kr",
-    "name": "CS윈드",
-    "sector": "전선·전력인프라"
-  },
   "005930": {
     "ticker": "005930",
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 1.59,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": 0.49,
+    "sector_status": "➡️ 보합"
   },
   "APP": {
     "ticker": "APP",
@@ -53,17 +57,6 @@
     "sector_momentum_5d_pct": 1.41,
     "sector_status": "📈 호조"
   },
-  "MSFT": {
-    "ticker": "MSFT",
-    "market": "us",
-    "name": "Microsoft Corporation",
-    "sector": "Technology",
-    "next_earnings": "2027-01-27",
-    "last_earnings_surprise_pct": 3.59,
-    "last_earnings_date": "2026-10-28",
-    "sector_momentum_5d_pct": 1.41,
-    "sector_status": "📈 호조"
-  },
   "GOOGL": {
     "ticker": "GOOGL",
     "market": "us",
@@ -74,6 +67,17 @@
     "last_earnings_date": "2026-10-28",
     "sector_momentum_5d_pct": 6.56,
     "sector_status": "🔥 강세"
+  },
+  "MSFT": {
+    "ticker": "MSFT",
+    "market": "us",
+    "name": "Microsoft Corporation",
+    "sector": "Technology",
+    "next_earnings": "2027-01-27",
+    "last_earnings_surprise_pct": 3.59,
+    "last_earnings_date": "2026-10-28",
+    "sector_momentum_5d_pct": 1.41,
+    "sector_status": "📈 호조"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -87,7 +91,7 @@
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-26T04:20:06+09:00",
+    "generated_at_iso": "2026-12-28T12:23:34+09:00",
     "tickers_count": 10,
     "dart_enabled": false
   }
