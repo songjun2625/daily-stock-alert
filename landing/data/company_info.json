@@ -10,7 +10,7 @@
     "market": "kr",
     "name": "SK하이닉스",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 0.49,
+    "sector_momentum_5d_pct": -0.56,
     "sector_status": "➡️ 보합"
   },
   "042700": {
@@ -18,7 +18,7 @@
     "market": "kr",
     "name": "한미반도체",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 0.49,
+    "sector_momentum_5d_pct": -0.56,
     "sector_status": "➡️ 보합"
   },
   "267260": {
@@ -32,7 +32,7 @@
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": 0.49,
+    "sector_momentum_5d_pct": -0.56,
     "sector_status": "➡️ 보합"
   },
   "APP": {
@@ -43,8 +43,8 @@
     "next_earnings": "2027-02-10",
     "last_earnings_surprise_pct": 6.68,
     "last_earnings_date": "2026-11-04",
-    "sector_momentum_5d_pct": 6.56,
-    "sector_status": "🔥 강세"
+    "sector_momentum_5d_pct": 2.97,
+    "sector_status": "📈 호조"
   },
   "ASML": {
     "ticker": "ASML",
@@ -54,8 +54,8 @@
     "next_earnings": "2027-01-27",
     "last_earnings_surprise_pct": 9.86,
     "last_earnings_date": "2026-10-14",
-    "sector_momentum_5d_pct": 1.41,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": -0.4,
+    "sector_status": "➡️ 보합"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -65,34 +65,12 @@
     "next_earnings": "2027-02-03",
     "last_earnings_surprise_pct": -29.54,
     "last_earnings_date": "2026-10-28",
-    "sector_momentum_5d_pct": 6.56,
-    "sector_status": "🔥 강세"
-  },
-  "MSFT": {
-    "ticker": "MSFT",
-    "market": "us",
-    "name": "Microsoft Corporation",
-    "sector": "Technology",
-    "next_earnings": "2027-01-27",
-    "last_earnings_surprise_pct": 3.59,
-    "last_earnings_date": "2026-10-28",
-    "sector_momentum_5d_pct": 1.41,
-    "sector_status": "📈 호조"
-  },
-  "AAPL": {
-    "ticker": "AAPL",
-    "market": "us",
-    "name": "Apple Inc.",
-    "sector": "Technology",
-    "next_earnings": "2027-01-28",
-    "last_earnings_surprise_pct": 5.8,
-    "last_earnings_date": "2026-11-02",
-    "sector_momentum_5d_pct": 1.41,
+    "sector_momentum_5d_pct": 2.97,
     "sector_status": "📈 호조"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-28T12:23:34+09:00",
-    "tickers_count": 10,
+    "generated_at_iso": "2026-12-29T08:23:11+09:00",
+    "tickers_count": 8,
     "dart_enabled": false
   }
 }
