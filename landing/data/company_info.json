@@ -22,7 +22,7 @@
     "market": "kr",
     "name": "한미반도체",
     "sector": "반도체",
-    "sector_momentum_5d_pct": -2.14,
+    "sector_momentum_5d_pct": -1.57,
     "sector_status": "📉 약세"
   },
   "005930": {
@@ -30,7 +30,7 @@
     "market": "kr",
     "name": "삼성전자",
     "sector": "반도체",
-    "sector_momentum_5d_pct": -2.14,
+    "sector_momentum_5d_pct": -1.57,
     "sector_status": "📉 약세"
   },
   "APP": {
@@ -41,8 +41,8 @@
     "next_earnings": "2027-02-10",
     "last_earnings_surprise_pct": 6.68,
     "last_earnings_date": "2026-11-04",
-    "sector_momentum_5d_pct": 2.97,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": 0.68,
+    "sector_status": "➡️ 보합"
   },
   "ASML": {
     "ticker": "ASML",
@@ -52,8 +52,8 @@
     "next_earnings": "2027-01-27",
     "last_earnings_surprise_pct": 9.86,
     "last_earnings_date": "2026-10-14",
-    "sector_momentum_5d_pct": -0.4,
-    "sector_status": "➡️ 보합"
+    "sector_momentum_5d_pct": -1.36,
+    "sector_status": "📉 약세"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -63,11 +63,11 @@
     "next_earnings": "2027-02-03",
     "last_earnings_surprise_pct": -29.54,
     "last_earnings_date": "2026-10-28",
-    "sector_momentum_5d_pct": 2.97,
-    "sector_status": "📈 호조"
+    "sector_momentum_5d_pct": 0.68,
+    "sector_status": "➡️ 보합"
   },
   "_meta": {
-    "generated_at_iso": "2026-12-29T13:59:15+09:00",
+    "generated_at_iso": "2026-12-30T05:48:00+09:00",
     "tickers_count": 8,
     "dart_enabled": false
   }
