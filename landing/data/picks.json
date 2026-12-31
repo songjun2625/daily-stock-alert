@@ -24,34 +24,35 @@
         "ticker": "068270",
         "name": "셀트리온",
         "sector": "바이오·헬스케어",
-        "price": 229000,
-        "change_pct_1d": 2.0044543429844186,
-        "market_cap": 52102172770304.0,
+        "price": 232500,
+        "change_pct_1d": 3.563474387527843,
+        "market_cap": 52898494939136.0,
         "operating_margin": 0.32516998,
         "revenue_growth": 0.531,
         "pe_ratio": null,
-        "drawdown_52w": 0.032394387491320696,
-        "rsi": 62.47379384155068,
-        "volume_spike": false,
+        "drawdown_52w": 0.017605655422410754,
+        "rsi": 64.64784500158146,
+        "volume_spike": true,
         "macd_golden_cross": true,
         "ma_aligned_up": true,
         "foreign_streak": 0,
         "institution_streak": 0,
         "earnings_surprise": null,
-        "score": 152.0,
+        "score": 162.0,
         "reasons": [
           "MACD 골든크로스",
           "5/20일선 정배열 시작",
+          "거래량 5일평균 1.5배+",
           "영업이익률 33%",
           "매출 성장 +53%"
         ],
-        "entry_low": 223675,
-        "entry_high": 232804,
-        "target": 249540,
-        "stoploss": 217589,
+        "entry_low": 226925,
+        "entry_high": 236482,
+        "target": 254003,
+        "stoploss": 220554,
         "narrative": {
-          "one_liner": "바이오·헬스케어 영업이익률 33% / RSI 62 반등 신호",
-          "thesis": "셀트리온(068270)는 매출 성장률 53% · 영업이익률 33%로 꾸준히 돈을 잘 버는 회사입니다. RSI 62로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+          "one_liner": "바이오·헬스케어 영업이익률 33% / RSI 65 반등 신호",
+          "thesis": "셀트리온(068270)는 매출 성장률 53% · 영업이익률 33%로 꾸준히 돈을 잘 버는 회사입니다. RSI 65로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -67,13 +68,13 @@
             },
             {
               "label": "RSI (과매도 지수)",
-              "value": "62",
+              "value": "65",
               "ok": false,
               "explain": "30~45 구간이 스윙 진입에 좋은 저평가 구간."
             },
             {
               "label": "52주 고점 대비",
-              "value": "-3%",
+              "value": "-2%",
               "ok": false,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -91,8 +92,8 @@
             },
             {
               "label": "거래량 1.5배+",
-              "value": "—",
-              "ok": false,
+              "value": "✓",
+              "ok": true,
               "explain": "5일 평균 대비 1.5배+ 거래 → 큰손 자금 유입."
             },
             {
@@ -125,6 +126,10 @@
             {
               "name": "5/20일선 정배열",
               "points": 8
+            },
+            {
+              "name": "거래량 1.5배+",
+              "points": 7
             }
           ],
           "hold_days": 5
@@ -134,14 +139,14 @@
         "ticker": "035900",
         "name": "JYP Ent.",
         "sector": "코스피·코스닥",
-        "price": 53000,
-        "change_pct_1d": 9.053497942386834,
-        "market_cap": 1756052193280.0,
+        "price": 53300,
+        "change_pct_1d": 9.670781893004122,
+        "market_cap": 1765992038400.0,
         "operating_margin": 0.17748,
         "revenue_growth": 0.15,
         "pe_ratio": null,
-        "drawdown_52w": 0.306672591563624,
-        "rsi": 69.65639952440993,
+        "drawdown_52w": 0.30274809679888975,
+        "rsi": 70.21339929414317,
         "volume_spike": true,
         "macd_golden_cross": true,
         "ma_aligned_up": true,
@@ -150,20 +155,20 @@
         "earnings_surprise": null,
         "score": 130.5,
         "reasons": [
-          "52주 고점 대비 -31%",
+          "52주 고점 대비 -30%",
           "MACD 골든크로스",
           "5/20일선 정배열 시작",
           "거래량 5일평균 1.5배+",
           "영업이익률 18%",
           "매출 성장 +15%"
         ],
-        "entry_low": 51608,
-        "entry_high": 53995,
-        "target": 58371,
-        "stoploss": 50016,
+        "entry_low": 51908,
+        "entry_high": 54295,
+        "target": 58671,
+        "stoploss": 50316,
         "narrative": {
           "one_liner": "코스피·코스닥 영업이익률 18% / RSI 70 반등 신호",
-          "thesis": "JYP Ent.(035900)는 매출 성장률 15% · 영업이익률 18%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 31% 떨어진 상태에서 RSI 70로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
+          "thesis": "JYP Ent.(035900)는 매출 성장률 15% · 영업이익률 18%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 30% 떨어진 상태에서 RSI 70로 중립 구간이며, MACD 골든크로스(추세 전환 신호)가 막 발생해 단기 반등 모멘텀이 형성됐습니다.",
           "signals": [
             {
               "label": "영업이익률",
@@ -185,7 +190,7 @@
             },
             {
               "label": "52주 고점 대비",
-              "value": "-31%",
+              "value": "-30%",
               "ok": true,
               "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
             },
@@ -254,14 +259,14 @@
         "ticker": "036570",
         "name": "엔씨소프트",
         "sector": "코스피·코스닥",
-        "price": 190600,
-        "change_pct_1d": 1.9796682718030922,
-        "market_cap": 3711432654848.0,
+        "price": 190400,
+        "change_pct_1d": 1.8726591760299671,
+        "market_cap": 3707537981440.0,
         "operating_margin": 0.16962999,
         "revenue_growth": 0.907,
         "pe_ratio": null,
-        "drawdown_52w": 0.43609467455621304,
-        "rsi": 54.877612195904064,
+        "drawdown_52w": 0.4366863905325444,
+        "rsi": 54.69241726200083,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": true,
@@ -274,10 +279,10 @@
           "영업이익률 17%",
           "매출 성장 +91%"
         ],
-        "entry_low": 185795,
-        "entry_high": 194032,
-        "target": 209133,
-        "stoploss": 180304,
+        "entry_low": 185595,
+        "entry_high": 193832,
+        "target": 208933,
+        "stoploss": 180104,
         "narrative": {
           "one_liner": "코스피·코스닥 영업이익률 17% / RSI 55 반등 신호",
           "thesis": "엔씨소프트(036570)는 매출 성장률 91% · 영업이익률 17%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 44% 떨어진 상태에서 RSI 55로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
@@ -359,14 +364,14 @@
         "ticker": "196170",
         "name": "알테오젠",
         "sector": "바이오·헬스케어",
-        "price": 190000,
-        "change_pct_1d": 0.7423117709437932,
-        "market_cap": 13207582277632.0,
+        "price": 190200,
+        "change_pct_1d": 0.8483563096500557,
+        "market_cap": 13221485346816.0,
         "operating_margin": 0.52961,
         "revenue_growth": 1.444,
         "pe_ratio": null,
-        "drawdown_52w": 0.5231660145360645,
-        "rsi": 55.12110171648656,
+        "drawdown_52w": 0.5226640840250498,
+        "rsi": 55.25549104921157,
         "volume_spike": false,
         "macd_golden_cross": false,
         "ma_aligned_up": true,
@@ -379,10 +384,10 @@
           "영업이익률 53%",
           "매출 성장 +144%"
         ],
-        "entry_low": 183722,
-        "entry_high": 194484,
-        "target": 214214,
-        "stoploss": 176548,
+        "entry_low": 183902,
+        "entry_high": 194698,
+        "target": 214491,
+        "stoploss": 176705,
         "narrative": {
           "one_liner": "바이오·헬스케어 영업이익률 53% / RSI 55 반등 신호",
           "thesis": "알테오젠(196170)는 매출 성장률 144% · 영업이익률 53%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 52% 떨어진 상태에서 RSI 55로 중립 구간이며, 5/20일선 정배열(상승 추세) 시작 단계라 단기 반등 가능성이 높습니다.",
@@ -462,46 +467,46 @@
       }
     ],
     "quant_pick": {
-      "ticker": "005930",
-      "name": "삼성전자",
+      "ticker": "000660",
+      "name": "SK하이닉스",
       "sector": "반도체",
-      "price": 176300,
-      "change_pct_1d": -2.650469353948093,
-      "market_cap": 1148052811284480.0,
-      "operating_margin": 0.46132,
-      "revenue_growth": 1.269,
+      "price": 1124000,
+      "change_pct_1d": -2.8522039757994833,
+      "market_cap": 792614806749184.0,
+      "operating_margin": 0.745,
+      "revenue_growth": 3.279,
       "pe_ratio": null,
-      "drawdown_52w": 0.5046781905196129,
-      "rsi": 43.1606493780645,
+      "drawdown_52w": 0.6073962494815203,
+      "rsi": 42.72589028674588,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 142.0,
+      "score": 112.0,
       "reasons": [
         "RSI 43(과매도 반등 후보)",
-        "영업이익률 46%",
-        "매출 성장 +127%"
+        "영업이익률 74%",
+        "매출 성장 +328%"
       ],
-      "entry_low": 171500,
-      "entry_high": 179729,
-      "target": 194815,
-      "stoploss": 166014,
+      "entry_low": 1077700,
+      "entry_high": 1157071,
+      "target": 1302585,
+      "stoploss": 1024786,
       "narrative": {
-        "one_liner": "반도체 영업이익률 46% / RSI 43 반등 신호",
-        "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 50% 떨어진 상태에서 RSI 43로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "반도체 영업이익률 74% / RSI 43 반등 신호",
+        "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 43로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "46%",
+            "value": "74%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "127%",
+            "value": "328%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
@@ -513,7 +518,7 @@
           },
           {
             "label": "52주 고점 대비",
-            "value": "-50%",
+            "value": "-61%",
             "ok": false,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
@@ -566,14 +571,14 @@
         "hold_days": 5
       },
       "quant_score": 195.0,
-      "score_original": 147.0,
+      "score_original": 117.0,
       "news_boost": -5.0,
       "news_positive": 1,
       "news_negative": 1,
       "news_headlines": [
         {
-          "title": "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-wednesday-trading-170208256.html",
+          "title": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/billionaires-quietly-loaded-5-stocks-204205872.html",
           "score": -10,
           "positive": [],
           "negative": [
@@ -581,30 +586,21 @@
           ]
         },
         {
-          "title": "Netlist Has Ripped 669% in a Year as Samsung and Micron Pay Up: Is It Too Late to Buy?",
-          "link": "https://www.tikr.com/blog/netlist-has-ripped-618-in-a-year-as-samsung-and-micron-pay-up-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-qv4fr34h",
+          "title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주",
+          "link": "https://www.mk.co.kr/news/realestate/12245887",
           "score": 5,
           "positive": [
-            "Buy"
-          ],
-          "negative": []
-        },
-        {
-          "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
-          "link": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html",
-          "score": 5,
-          "positive": [
-            "Buy"
+            "수주"
           ],
           "negative": []
         }
       ]
     },
-    "updated_at_iso": "2026-12-30T12:46:12.273327+09:00",
-    "updated_at_kst": "2026.12.30 (수) 12:46 KST"
+    "updated_at_iso": "2026-12-31T12:54:50.108049+09:00",
+    "updated_at_kst": "2026.12.31 (목) 12:54 KST"
   },
-  "updated_at_iso": "2026-12-31T05:15:41.084402+09:00",
-  "updated_at_kst": "2026.12.31 (목) 05:15 KST",
+  "updated_at_iso": "2026-12-31T12:54:50.108049+09:00",
+  "updated_at_kst": "2026.12.31 (목) 12:54 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
