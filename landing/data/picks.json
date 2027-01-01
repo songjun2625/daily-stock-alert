@@ -467,46 +467,46 @@
       }
     ],
     "quant_pick": {
-      "ticker": "000660",
-      "name": "SK하이닉스",
+      "ticker": "005930",
+      "name": "삼성전자",
       "sector": "반도체",
-      "price": 1124000,
-      "change_pct_1d": -2.8522039757994833,
-      "market_cap": 792614806749184.0,
-      "operating_margin": 0.745,
-      "revenue_growth": 3.279,
+      "price": 176100,
+      "change_pct_1d": -2.76090557702926,
+      "market_cap": 1146750362451968.0,
+      "operating_margin": 0.46132,
+      "revenue_growth": 1.269,
       "pe_ratio": null,
-      "drawdown_52w": 0.6073962494815203,
-      "rsi": 42.72589028674588,
+      "drawdown_52w": 0.5052400549756685,
+      "rsi": 43.03756751668522,
       "volume_spike": false,
       "macd_golden_cross": false,
       "ma_aligned_up": false,
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 117.0,
+      "score": 122.0,
       "reasons": [
         "RSI 43(과매도 반등 후보)",
-        "영업이익률 74%",
-        "매출 성장 +328%"
+        "영업이익률 46%",
+        "매출 성장 +127%"
       ],
-      "entry_low": 1077700,
-      "entry_high": 1157071,
-      "target": 1302585,
-      "stoploss": 1024786,
+      "entry_low": 171290,
+      "entry_high": 179536,
+      "target": 194653,
+      "stoploss": 165793,
       "narrative": {
-        "one_liner": "반도체 영업이익률 74% / RSI 43 반등 신호",
-        "thesis": "SK하이닉스(000660)는 매출 성장률 328% · 영업이익률 74%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 61% 떨어진 상태에서 RSI 43로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
+        "one_liner": "반도체 영업이익률 46% / RSI 43 반등 신호",
+        "thesis": "삼성전자(005930)는 매출 성장률 127% · 영업이익률 46%로 꾸준히 돈을 잘 버는 회사입니다. 52주 고점 대비 51% 떨어진 상태에서 RSI 43로 약세 구간(반등 가능) 구간이며, 기술적·펀더멘털 신호 조합으로 단기 진입 후보로 선정됐습니다.",
         "signals": [
           {
             "label": "영업이익률",
-            "value": "74%",
+            "value": "46%",
             "ok": true,
             "explain": "매출 100원 중 이만큼이 이익. 10% 이상이면 KR 평균 이상 수익성."
           },
           {
             "label": "매출 성장",
-            "value": "328%",
+            "value": "127%",
             "ok": true,
             "explain": "전년 대비 매출 성장률. 5% 이상이면 성장 기업."
           },
@@ -518,7 +518,7 @@
           },
           {
             "label": "52주 고점 대비",
-            "value": "-61%",
+            "value": "-51%",
             "ok": false,
             "explain": "좋은 회사가 -10~-35% 빠지면 '세일 중'."
           },
@@ -571,14 +571,23 @@
         "hold_days": 5
       },
       "quant_score": 195.0,
-      "score_original": 112.0,
+      "score_original": 117.0,
       "news_boost": 5.0,
       "news_positive": 1,
       "news_negative": 0,
       "news_headlines": [
         {
-          "title": "Marvell Technology vs. SK Hynix: Which Tech Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/31/marvell-technology-vs-sk-hynix-which-tech-stock-is-a-better-buy-for-2027/",
+          "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
+          "link": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence",
+          "score": 5,
+          "positive": [
+            "Buy"
+          ],
+          "negative": []
+        },
+        {
+          "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/",
           "score": 5,
           "positive": [
             "Buy"
@@ -596,11 +605,11 @@
         }
       ]
     },
-    "updated_at_iso": "2026-12-31T12:54:50.108049+09:00",
-    "updated_at_kst": "2026.12.31 (목) 12:54 KST"
+    "updated_at_iso": "2027-01-01T13:05:05.762797+09:00",
+    "updated_at_kst": "2027.01.01 (금) 13:05 KST"
   },
-  "updated_at_iso": "2027-01-01T05:33:11.688359+09:00",
-  "updated_at_kst": "2027.01.01 (금) 05:33 KST",
+  "updated_at_iso": "2027-01-01T13:05:05.762797+09:00",
+  "updated_at_kst": "2027.01.01 (금) 13:05 KST",
   "us": {
     "picks": [],
     "quant_pick": null,

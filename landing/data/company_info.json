@@ -27,16 +27,16 @@
     "sector_momentum_5d_pct": 1.82,
     "sector_status": "📈 호조"
   },
-  "000660": {
-    "ticker": "000660",
+  "005930": {
+    "ticker": "005930",
     "market": "kr",
-    "name": "SK하이닉스",
+    "name": "삼성전자",
     "sector": "반도체",
     "sector_momentum_5d_pct": 0.62,
     "sector_status": "➡️ 보합"
   },
   "_meta": {
-    "generated_at_iso": "2027-01-01T05:33:12+09:00",
+    "generated_at_iso": "2027-01-01T13:05:09+09:00",
     "tickers_count": 5,
     "dart_enabled": false
   }
