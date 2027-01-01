@@ -7,7 +7,7 @@
       "summary": "한국장 변동성 안정"
     },
     "vix": {
-      "value": 17.9,
+      "value": 17.69,
       "label": "안정",
       "light": "🟢",
       "summary": "공포지수 낮아 변동성 안정"
@@ -484,7 +484,7 @@
       "foreign_streak": 0,
       "institution_streak": 0,
       "earnings_surprise": null,
-      "score": 122.0,
+      "score": 132.0,
       "reasons": [
         "RSI 43(과매도 반등 후보)",
         "영업이익률 46%",
@@ -571,32 +571,32 @@
         "hold_days": 5
       },
       "quant_score": 195.0,
-      "score_original": 117.0,
-      "news_boost": 5.0,
-      "news_positive": 1,
+      "score_original": 122.0,
+      "news_boost": 10.0,
+      "news_positive": 2,
       "news_negative": 0,
       "news_headlines": [
         {
+          "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+          "link": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/",
+          "score": 5,
+          "positive": [
+            "Buy"
+          ],
+          "negative": []
+        },
+        {
+          "title": "“Four Successive Generations” of DRAM Leadership, Says Micron’s CEO. So Why Does SK Hynix Still Lead HBM?",
+          "link": "https://www.tikr.com/blog/four-successive-generations-of-dram-leadership-says-microns-ceo-so-why-does-sk-hynix-still-lead-hbm?ref=yahoofinance&tlnk=yf-270101-4g84gv7q",
+          "score": 5,
+          "positive": [
+            "HBM"
+          ],
+          "negative": []
+        },
+        {
           "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
           "link": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence",
-          "score": 5,
-          "positive": [
-            "Buy"
-          ],
-          "negative": []
-        },
-        {
-          "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/",
-          "score": 5,
-          "positive": [
-            "Buy"
-          ],
-          "negative": []
-        },
-        {
-          "title": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
-          "link": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc",
           "score": 5,
           "positive": [
             "Buy"
@@ -608,20 +608,20 @@
     "updated_at_iso": "2027-01-01T13:05:05.762797+09:00",
     "updated_at_kst": "2027.01.01 (금) 13:05 KST"
   },
-  "updated_at_iso": "2027-01-01T13:05:05.762797+09:00",
-  "updated_at_kst": "2027.01.01 (금) 13:05 KST",
+  "updated_at_iso": "2027-01-02T05:52:47.758897+09:00",
+  "updated_at_kst": "2027.01.02 (토) 05:52 KST",
   "us": {
     "picks": [],
     "quant_pick": null,
     "no_pick_reason": "오늘 미장에서 추천 임계(80점)를 넘는 종목 없음 (최고 0점). 약한 신호로 무리하게 진입하지 않습니다",
     "traffic_light": {
-      "vix": 17.9,
+      "vix": 17.69,
       "light": "🟢",
       "label": "매수 OK",
       "summary": "공포지수 낮아서 매수 괜찮은 날"
     },
-    "updated_at_iso": "2027-01-01T05:33:11.688359+09:00",
-    "updated_at_kst": "2027.01.01 (금) 05:33 KST"
+    "updated_at_iso": "2027-01-02T05:52:47.758897+09:00",
+    "updated_at_kst": "2027.01.02 (토) 05:52 KST"
   },
   "futures": {
     "picks": [
